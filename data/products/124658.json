@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124658",
+    "sku": "CLTP1230D1CWEC",
+    "name": "Casio Enticer Analog Wrist Watch for Women (LTP-1230D-1C)",
+    "slug": "casio-enticer-analog-wrist-watch-for-women-ltp-1230d-1c",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/l/t/ltp-1230d-1c-20-11-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7110.0,
+    "special_price": 5120.0,
+    "discount": 28.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7110.0,
+      "special_price": 5120.0,
+      "discount": 28.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 21:40:15"
+    }
+  ]
+}
