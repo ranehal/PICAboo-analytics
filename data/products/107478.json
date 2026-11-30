@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "107478",
+    "sku": "SK75S30SSO",
+    "name": "Sony Bravia 3 75 Inch 4K Ultra HD Smart Google TV (K-75S30)",
+    "slug": "sony-bravia-3-75-inch-4k-ultra-hd-smart-google-tv-k-75s30",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/k/-/k-75s30-27-1-25-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 421900.0,
+    "special_price": 287450.0,
+    "discount": 32.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 421900.0,
+      "special_price": 287450.0,
+      "discount": 32.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:07:10"
+    }
+  ]
+}

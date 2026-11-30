@@ -10,8 +10,8 @@
     "unit": "L",
     "unit_value": 559.0,
     "price": 384900.0,
-    "special_price": 377202.0,
-    "discount": 2.0,
+    "special_price": 354890.0,
+    "discount": 8.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -365,6 +365,13 @@
       "discount": 2.0,
       "stock_available": 1,
       "scraped_at": "2026-10-06 03:49:55"
+    },
+    {
+      "price": 384900.0,
+      "special_price": 354890.0,
+      "discount": 8.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:06:34"
     }
   ]
 }

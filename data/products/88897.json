@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "88897",
+    "sku": "SQT3HEPAFBSBD",
+    "name": "Smart Air QT3 HEPA Filter Bundle Pack (2 filters)",
+    "slug": "smart-qt3-hepa-filter-bundle-pack-2-filters",
+    "category_id": "452",
+    "category_name": "Air Purifier",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/q/t/qt3-hepa-filter-bundle-pack-_2-filters_.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2750.0,
+    "special_price": 2700.0,
+    "discount": 2.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2750.0,
+      "special_price": 2700.0,
+      "discount": 2.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:05:13"
+    }
+  ]
+}

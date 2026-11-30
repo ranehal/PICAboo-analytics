@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "88895",
+    "sku": "SQT3PAPHSBD",
+    "name": "Smart Air QT3 Portable Air Purifier- Home",
+    "slug": "smart-qt3-portable-air-purifier-home",
+    "category_id": "452",
+    "category_name": "Air Purifier",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/q/t/qt3-home-29-11-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4500.0,
+    "special_price": 4410.0,
+    "discount": 2.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4500.0,
+      "special_price": 4410.0,
+      "discount": 2.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:05:13"
+    }
+  ]
+}

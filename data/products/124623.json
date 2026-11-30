@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124623",
+    "sku": "QPB30APBTTZ",
+    "name": "QCY Pulse 30000mAh Power Bank with Built-in Cables (PB30A)",
+    "slug": "qcy-pulse-30000mah-power-bank-with-built-in-cables-pb30a",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/p/b/pb30a-29-nov-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3250.0,
+    "special_price": 3159.0,
+    "discount": 3.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3250.0,
+      "special_price": 3159.0,
+      "discount": 3.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:08:30"
+    }
+  ]
+}

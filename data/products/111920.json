@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/a/q/aq-800ecgg-4a-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 8529.0,
-    "special_price": 0.0,
-    "discount": 0.0,
+    "price": 7990.0,
+    "special_price": 6950.0,
+    "discount": 13.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -673,6 +673,13 @@
       "discount": 0.0,
       "stock_available": 1,
       "scraped_at": "2026-11-28 00:37:15"
+    },
+    {
+      "price": 7990.0,
+      "special_price": 6950.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:13:18"
     }
   ]
 }

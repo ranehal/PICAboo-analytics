@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "103823",
+    "sku": "BOKGHTI32BSH",
+    "name": "BOSCH 619L Series 6 Free-Standing Bottom Refrigerator (KGN86AI32U)",
+    "slug": "bosch-619l-series-6-free-standing-bottom-refrigerator-kgn86ai32u",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/k/g/kgn86ai32u-25-5-25-1_1.jpg",
+    "unit": "L",
+    "unit_value": 619.0,
+    "price": 411900.0,
+    "special_price": 379390.0,
+    "discount": 8.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 411900.0,
+      "special_price": 379390.0,
+      "discount": 8.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:06:34"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124607",
+    "sku": "QCRC30SOETTZ",
+    "name": "QCY Crossky C30S Open-Ear TWS Earbuds",
+    "slug": "qcy-crossky-c30s-open-ear-tws-earbuds",
+    "category_id": "2057",
+    "category_name": "True Wireless Earbuds",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/3/c30-crossky-29-11-26-5_1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3789.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3789.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:08:06"
+    }
+  ]
+}

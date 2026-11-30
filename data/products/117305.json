@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/s/e/select-4-go-4-6-26-1_1.jpg",
     "unit": "g",
     "unit_value": 4.0,
-    "price": 3499.0,
-    "special_price": 2579.0,
-    "discount": 26.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   "history": [
     {
@@ -687,6 +687,13 @@
       "discount": 26.0,
       "stock_available": 1,
       "scraped_at": "2026-11-28 00:33:19"
+    },
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-11-30 00:08:23"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "110042",
+    "sku": "CMTPE735D1AVWEC",
+    "name": "Casio Standard Black Dial Watch for Men (MTP-E735D-1AV)",
+    "slug": "casio-standard-black-dial-watch-for-men-mtp-e735d-1av",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/t/mtp-e735d-1av-29-11-26.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 12000.0,
+    "special_price": 10010.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 12000.0,
+      "special_price": 10010.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:12:33"
+    }
+  ]
+}

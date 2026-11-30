@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "107476",
+    "sku": "SK75XR70RNG",
+    "name": "Sony\u00a0Bravia\u00a07 75 Inch 4K HDR Smart Google TV (K-75XR70)",
+    "slug": "sony-bravia-7-75-inch-4k-hdr-smart-google-tv-k-75xr70",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/k/7/k75xr70-26-1-25-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 712900.0,
+    "special_price": 464780.0,
+    "discount": 35.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 712900.0,
+      "special_price": 464780.0,
+      "discount": 35.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:07:10"
+    }
+  ]
+}

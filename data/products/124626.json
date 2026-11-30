@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124626",
+    "sku": "QE7RWHTTZ",
+    "name": "QCY Era 7 Retro Over-Ear Wireless Headphone",
+    "slug": "qcy-era-7-retro-over-ear-wireless-headphone",
+    "category_id": "2528",
+    "category_name": "Bluetooth Headphone",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/e/r/era-7-29-nov-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3550.0,
+    "special_price": 3400.0,
+    "discount": 4.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3550.0,
+      "special_price": 3400.0,
+      "discount": 4.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:07:48"
+    }
+  ]
+}

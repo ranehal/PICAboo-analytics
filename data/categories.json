@@ -32,7 +32,7 @@
     "name": "Air Purifier",
     "slug": "air-purifier",
     "parent_id": "7",
-    "prod_count": 46
+    "prod_count": 63
   },
   {
     "id": "3926",
@@ -46,7 +46,7 @@
     "name": "Bluetooth Headphone",
     "slug": "bluetooth-headphone",
     "parent_id": "197",
-    "prod_count": 299
+    "prod_count": 300
   },
   {
     "id": "148",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1013
+    "prod_count": 1018
   },
   {
     "id": "4312",
@@ -452,7 +452,7 @@
     "name": "Iron",
     "slug": "iron",
     "parent_id": "7",
-    "prod_count": 78
+    "prod_count": 79
   },
   {
     "id": "156",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 594
+    "prod_count": 595
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2123
+    "prod_count": 2125
   },
   {
     "id": "3480",
@@ -641,7 +641,7 @@
     "name": "Others",
     "slug": "electronics-others",
     "parent_id": "7",
-    "prod_count": 186
+    "prod_count": 190
   },
   {
     "id": "202",
@@ -690,7 +690,7 @@
     "name": "Power Bank",
     "slug": "power-bank",
     "parent_id": "197",
-    "prod_count": 357
+    "prod_count": 358
   },
   {
     "id": "3135",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 446
+    "prod_count": 447
   },
   {
     "id": "1765",
@@ -977,7 +977,7 @@
     "name": "True Wireless Earbuds",
     "slug": "true-wireless-earbud",
     "parent_id": "197",
-    "prod_count": 533
+    "prod_count": 537
   },
   {
     "id": "460",

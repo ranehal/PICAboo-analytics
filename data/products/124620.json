@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124620",
+    "sku": "OOHVIT201NMOV",
+    "name": "Oraimo TCUP ThermoGo 750ml Stainless Steel Insulated Thermos (OH-VIT201N)- Black",
+    "slug": "oraimo-tcup-thermogo-750ml-stainless-steel-insulated-thermos-oh-vit201n-black",
+    "category_id": "2257",
+    "category_name": "Others",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/h/oh-vit201n-29-11-26-3.jpg",
+    "unit": "ml",
+    "unit_value": 750.0,
+    "price": 1640.0,
+    "special_price": 1450.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1640.0,
+      "special_price": 1450.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:05:49"
+    }
+  ]
+}

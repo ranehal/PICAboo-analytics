@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/o/h/ohp-316-20-4-26.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 2810.0,
-    "special_price": 2530.0,
+    "price": 2805.0,
+    "special_price": 2519.0,
     "discount": 10.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   "history": [
     {
@@ -680,6 +680,13 @@
       "discount": 10.0,
       "stock_available": 1,
       "scraped_at": "2026-11-28 00:32:55"
+    },
+    {
+      "price": 2805.0,
+      "special_price": 2519.0,
+      "discount": 10.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:07:37"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "88879",
+    "sku": "SBMM2ASBD",
+    "name": "Smart Air Blast Mini Mk II Air Purifier",
+    "slug": "smart-blast-mini-mk-2-air-purifier",
+    "category_id": "452",
+    "category_name": "Air Purifier",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/b/l/blast-mini.29-11-26-1jpg.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 65000.0,
+    "special_price": 63770.0,
+    "discount": 2.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 65000.0,
+      "special_price": 63770.0,
+      "discount": 2.0,
+      "stock_available": 1,
+      "scraped_at": "2026-11-30 00:05:13"
+    }
+  ]
+}
