@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124690",
+    "sku": "C(MTPB210D2A1WEC",
+    "name": "Casio Enticer Quartz Stainless Steel Watch for Men (MTP-B210D-2A1)",
+    "slug": "casio-enticer-quartz-stainless-steel-watch-for-men-mtp-b210d-2a1",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/t/mtp-b210d-2a1-12-1-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 11440.0,
+    "special_price": 9450.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 11440.0,
+      "special_price": 9450.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:57:12"
+    }
+  ]
+}

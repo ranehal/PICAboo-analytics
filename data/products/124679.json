@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124679",
+    "sku": "38040PP01RYW",
+    "name": "Fastrack Trendies Men\u2019s Watch (38040PP01)",
+    "slug": "fastrack-trendies-men-s-watch-38040pp01",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/3/8/38040pp01-1-12-2026.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3816.0,
+    "special_price": 3300.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3816.0,
+      "special_price": 3300.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:56:35"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124687",
+    "sku": "68044WL01RYW",
+    "name": "Fastrack Stunners X Black Dial Women\u2019s Watch (68044WL01)",
+    "slug": "fastrack-stunners-x-black-dial-women-s-watch-68044wl01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/8/68044wl01-1-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5268.0,
+    "special_price": 4550.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5268.0,
+      "special_price": 4550.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:57:05"
+    }
+  ]
+}

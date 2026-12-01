@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124697",
+    "sku": "6247NM02GRYW",
+    "name": "Fastrack Stunners Gold Dial Women\u2019s Watch (6247NM02)",
+    "slug": "fastrack-stunners-gold-dial-women-s-watch-6247nm02",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6247nm02-1-12-2026-5.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5536.0,
+    "special_price": 4780.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5536.0,
+      "special_price": 4780.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:57:05"
+    }
+  ]
+}

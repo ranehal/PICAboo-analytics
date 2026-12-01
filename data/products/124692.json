@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124692",
+    "sku": "CMTPE735L8AVWEC",
+    "name": "Casio Classic Grey Dial Leather Strap Watch for Men (MTP-E735L-8AV)",
+    "slug": "casio-classic-grey-dial-leather-strap-watch-for-men-mtp-e735l-8av",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/t/mtp-e735l-8a-1-12-26-1.jpg",
+    "unit": "L",
+    "unit_value": 735.0,
+    "price": 11440.0,
+    "special_price": 9450.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 11440.0,
+      "special_price": 9450.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:56:35"
+    }
+  ]
+}

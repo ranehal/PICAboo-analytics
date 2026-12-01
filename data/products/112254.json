@@ -9,8 +9,8 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/t/5/t530dw-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 25000.0,
-    "special_price": 24930.0,
+    "price": 25400.0,
+    "special_price": 0.0,
     "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
@@ -687,6 +687,13 @@
       "discount": 0.0,
       "stock_available": 1,
       "scraped_at": "2026-11-30 00:10:27"
+    },
+    {
+      "price": 25400.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:55:07"
     }
   ]
 }

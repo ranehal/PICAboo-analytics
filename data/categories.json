@@ -46,7 +46,7 @@
     "name": "Bluetooth Headphone",
     "slug": "bluetooth-headphone",
     "parent_id": "197",
-    "prod_count": 300
+    "prod_count": 302
   },
   {
     "id": "148",
@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 394
+    "prod_count": 395
   },
   {
     "id": "167",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1018
+    "prod_count": 1019
   },
   {
     "id": "4312",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 596
+    "prod_count": 598
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2131
+    "prod_count": 2137
   },
   {
     "id": "3480",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 261
+    "prod_count": 262
   },
   {
     "id": "47",
@@ -816,7 +816,7 @@
     "name": "Shaver & Trimmer",
     "slug": "shaver-trimmer",
     "parent_id": "1837",
-    "prod_count": 180
+    "prod_count": 181
   },
   {
     "id": "3593",
@@ -1075,7 +1075,7 @@
     "name": "Women's Watches",
     "slug": "womens-watch",
     "parent_id": "1837",
-    "prod_count": 434
+    "prod_count": 444
   },
   {
     "id": "239",

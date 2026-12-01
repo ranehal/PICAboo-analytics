@@ -10,10 +10,10 @@
     "unit": "L",
     "unit_value": 4.1,
     "price": 17560.0,
-    "special_price": 8930.0,
-    "discount": 49.0,
+    "special_price": 9350.0,
+    "discount": 47.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -617,6 +617,13 @@
       "discount": 49.0,
       "stock_available": 1,
       "scraped_at": "2026-11-30 00:04:18"
+    },
+    {
+      "price": 17560.0,
+      "special_price": 9350.0,
+      "discount": 47.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:50:22"
     }
   ]
 }

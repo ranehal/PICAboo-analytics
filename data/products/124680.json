@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124680",
+    "sku": "CLTPV300L4AWEC",
+    "name": "Casio Enticer Pink Leather Watch for Women (LTP-V300L-4A)",
+    "slug": "casio-enticer-pink-leather-watch-for-women-ltp-v300l-4a",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/l/t/ltp-v300l-4a-1-12-26-1.jpg",
+    "unit": "L",
+    "unit_value": 300.0,
+    "price": 8110.0,
+    "special_price": 6120.0,
+    "discount": 25.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8110.0,
+      "special_price": 6120.0,
+      "discount": 25.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-01 20:57:05"
+    }
+  ]
+}
