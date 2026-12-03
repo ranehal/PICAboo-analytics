@@ -53,7 +53,7 @@
     "name": "Camera Accessories",
     "slug": "camera-accessories",
     "parent_id": "197",
-    "prod_count": 43
+    "prod_count": 44
   },
   {
     "id": "1742",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1019
+    "prod_count": 1020
   },
   {
     "id": "4312",
@@ -298,7 +298,7 @@
     "name": "Grinder & Blender",
     "slug": "blender",
     "parent_id": "7",
-    "prod_count": 209
+    "prod_count": 210
   },
   {
     "id": "59",
@@ -403,7 +403,7 @@
     "name": "Honor",
     "slug": "honor",
     "parent_id": "171",
-    "prod_count": 22
+    "prod_count": 23
   },
   {
     "id": "190",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 598
+    "prod_count": 603
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2137
+    "prod_count": 2142
   },
   {
     "id": "3480",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 262
+    "prod_count": 266
   },
   {
     "id": "47",
@@ -648,7 +648,7 @@
     "name": "Others ",
     "slug": "mobile-accessories-others",
     "parent_id": "197",
-    "prod_count": 220
+    "prod_count": 222
   },
   {
     "id": "1983",
@@ -795,7 +795,7 @@
     "name": "Selfie Stick",
     "slug": "selfie-sticks-vr-otg",
     "parent_id": "197",
-    "prod_count": 30
+    "prod_count": 31
   },
   {
     "id": "3494",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 447
+    "prod_count": 448
   },
   {
     "id": "1765",
@@ -1075,7 +1075,7 @@
     "name": "Women's Watches",
     "slug": "womens-watch",
     "parent_id": "1837",
-    "prod_count": 444
+    "prod_count": 457
   },
   {
     "id": "239",

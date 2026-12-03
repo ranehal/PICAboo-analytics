@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124712",
+    "sku": "F6225NM01RYW",
+    "name": "Fastrack Tick Tock Quartz Analog Black Dial with Black Stainless Steel Strap Watch for Women (6225NM01)",
+    "slug": "fastrack-tick-tock-quartz-analog-black-dial-with-black-stainless-steel-strap-watch-for-women-6225nm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6225nm01-2-1226.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9084.0,
+    "special_price": 7850.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9084.0,
+      "special_price": 7850.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:31"
+    }
+  ]
+}

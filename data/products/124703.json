@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124703",
+    "sku": "F6237NM01RYW",
+    "name": "Fastrack Glitch Quartz Analog Grey Dial Metal Strap Watch for Women (6237NM01)",
+    "slug": "fastrack-glitch-quartz-analog-grey-dial-metal-strap-watch-for-women-6237nm01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6237nm01-2-1226.1-jpg.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6880.0,
+    "special_price": 5940.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6880.0,
+      "special_price": 5940.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:41"
+    }
+  ]
+}

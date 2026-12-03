@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124727",
+    "sku": "T2648WM11RYW",
+    "name": "Titan Neo Quartz Analog Maroon Dial Rose Gold Metal Strap Watch for Women (2648WM11)",
+    "slug": "titan-neo-quartz-analog-maroon-dial-rose-gold-metal-strap-watch-for-women-2648wm11",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/6/2648wm11-3-1226.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9224.0,
+    "special_price": 7970.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9224.0,
+      "special_price": 7970.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:31"
+    }
+  ]
+}

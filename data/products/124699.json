@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124699",
+    "sku": "F6237QM01RYW",
+    "name": "Fastrack Glitch Quartz Analog Brown Dial Metal Strap Watch for Women (6237QM01)",
+    "slug": "fastrack-glitch-quartz-analog-brown-dial-metal-strap-watch-for-women-6237qm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6237qm01-2-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6020.0,
+    "special_price": 5200.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6020.0,
+      "special_price": 5200.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:32"
+    }
+  ]
+}

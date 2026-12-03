@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124726",
+    "sku": "UTSK21TTZ",
+    "name": "Ulanzi Magnetic Auto-Open Tripod (SK-21)",
+    "slug": "ulanzi-magnetic-auto-open-tripod-sk-21",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/k/sk-21-3-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2700.0,
+    "special_price": 2569.0,
+    "discount": 5.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2700.0,
+      "special_price": 2569.0,
+      "discount": 5.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:46:39"
+    }
+  ]
+}

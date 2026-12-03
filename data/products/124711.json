@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124711",
+    "sku": "F6216QM02RYW",
+    "name": "Fastrack Style Up Quartz Analog Blue Dial Metal Strap Watch for Women (6216QM02)",
+    "slug": "fastrack-style-up-quartz-analog-blue-dial-metal-strap-watch-for-women-6216qm02",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6216qm02-2-1226.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8331.0,
+    "special_price": 7190.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8331.0,
+      "special_price": 7190.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:31"
+    }
+  ]
+}

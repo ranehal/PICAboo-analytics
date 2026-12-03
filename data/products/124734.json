@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124734",
+    "sku": "N2200DZBE",
+    "name": "Novena 3000W Multi-Pan Infrared Cooker (NIFC-2200D)",
+    "slug": "novena-3000w-multi-pan-infrared-cooker-nifc-2200d",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/i/nifc-2200d-3-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 10700.0,
+    "special_price": 7590.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10700.0,
+      "special_price": 7590.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:42:11"
+    }
+  ]
+}

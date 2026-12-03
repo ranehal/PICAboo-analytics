@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124714",
+    "sku": "F6207WM01RYW",
+    "name": "Fastrack Ruffles Quartz Analog Black Dial Stainless Steel Strap Watch for Women (6207WM01)",
+    "slug": "fastrack-ruffles-quartz-analog-black-dial-stainless-steel-strap-watch-for-women-6207wm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6207wm01-2-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 10159.0,
+    "special_price": 8770.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10159.0,
+      "special_price": 8770.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:31"
+    }
+  ]
+}

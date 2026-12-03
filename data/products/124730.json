@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124730",
+    "sku": "UFLLM21TTZ",
+    "name": "Ulanzi Foldable Magnetic Fill Light (LM21)",
+    "slug": "ulanzi-foldable-magnetic-fill-light-lm21",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/l/m/lm21-3-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2100.0,
+    "special_price": 2069.0,
+    "discount": 1.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2100.0,
+      "special_price": 2069.0,
+      "discount": 1.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:46:39"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124732",
+    "sku": "USBF02TTZ",
+    "name": "Ulanzi Camera Sling Bag (F02)",
+    "slug": "ulanzi-camera-sling-bag-f02",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/f/0/f02-3-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2000.0,
+    "special_price": 1899.0,
+    "discount": 5.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2000.0,
+      "special_price": 1899.0,
+      "discount": 5.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:44:02"
+    }
+  ]
+}

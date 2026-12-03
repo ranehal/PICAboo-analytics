@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124723",
+    "sku": "F6298QM01RYW",
+    "name": "Fastrack Opulence Quartz Analog Black Dial Brown Metal Strap Watch for Women (6298QM01)",
+    "slug": "fastrack-opulence-quartz-analog-black-dial-brown-metal-strap-watch-for-women-6298qm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6298qm01-3-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 15749.0,
+    "special_price": 13600.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 15749.0,
+      "special_price": 13600.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:48:31"
+    }
+  ]
+}

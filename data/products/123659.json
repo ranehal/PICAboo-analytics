@@ -9,11 +9,11 @@
     "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/a/nano-50000mah-19-10-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 3490.0,
+    "special_price": 2619.0,
+    "discount": 25.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   "history": [
     {
@@ -274,6 +274,13 @@
       "discount": 0.0,
       "stock_available": 0,
       "scraped_at": "2026-12-01 20:53:26"
+    },
+    {
+      "price": 3490.0,
+      "special_price": 2619.0,
+      "discount": 25.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-03 12:44:58"
     }
   ]
 }
