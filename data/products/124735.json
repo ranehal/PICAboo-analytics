@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124735",
+    "sku": "BAFDW5ZBE",
+    "name": "Bajaj 1400W 4.2L Digital Air Fryer (DW 5)",
+    "slug": "bajaj-1400w-4-2l-digital-air-fryer-dw-5",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-5-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 4.2,
+    "price": 8990.0,
+    "special_price": 6380.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8990.0,
+      "special_price": 6380.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-04 07:00:00"
+    }
+  ]
+}

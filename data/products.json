@@ -1,5 +1,53 @@
 [
   {
+    "id": "124737",
+    "sku": "BAFDW9ZBE",
+    "name": "Bajaj 2700W 7.6L Digital Air Fryer (DW 9)",
+    "slug": "bajaj-2700w-7-6l-digital-air-fryer-dw-9",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-9-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 7.6,
+    "price": 13640.0,
+    "special_price": 9680.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  {
+    "id": "124735",
+    "sku": "BAFDW5ZBE",
+    "name": "Bajaj 1400W 4.2L Digital Air Fryer (DW 5)",
+    "slug": "bajaj-1400w-4-2l-digital-air-fryer-dw-5",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-5-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 4.2,
+    "price": 8990.0,
+    "special_price": 6380.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  {
+    "id": "124736",
+    "sku": "BAFDW7ZBE",
+    "name": "Bajaj 1600W 5.7L Digital Air Fryer (DW 7)",
+    "slug": "bajaj-1600w-5-7l-digital-air-fryer-dw-7",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-7-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 5.7,
+    "price": 10540.0,
+    "special_price": 7480.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  {
     "id": "124719",
     "sku": "F3123NM01RYW",
     "name": "Fastrack All Nighters Quartz Analog Black Dial Metal Strap Watch for Men (3123NM01)",
@@ -24970,10 +25018,10 @@
     "unit": null,
     "unit_value": null,
     "price": 17500.0,
-    "special_price": 12155.0,
-    "discount": 31.0,
+    "special_price": 11750.0,
+    "discount": 33.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   {
     "id": "121785",
@@ -25594,7 +25642,7 @@
     "unit": null,
     "unit_value": null,
     "price": 6850.0,
-    "special_price": 3800.0,
+    "special_price": 3750.0,
     "discount": 45.0,
     "stock_available": 1,
     "is_atl": 0
@@ -129129,11 +129177,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/a/w/awei-pd81t-eu-11-4-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 999.0,
+    "special_price": 549.0,
+    "discount": 45.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "120605",
@@ -140138,10 +140186,10 @@
     "unit": null,
     "unit_value": null,
     "price": 180.0,
-    "special_price": 99.0,
-    "discount": 45.0,
+    "special_price": 130.0,
+    "discount": 28.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "111175",
@@ -188986,8 +189034,8 @@
     "unit": null,
     "unit_value": null,
     "price": 9900.0,
-    "special_price": 7190.0,
-    "discount": 27.0,
+    "special_price": 6850.0,
+    "discount": 31.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -190298,10 +190346,10 @@
     "unit": null,
     "unit_value": null,
     "price": 10900.0,
-    "special_price": 8890.0,
-    "discount": 18.0,
+    "special_price": 8590.0,
+    "discount": 21.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   {
     "id": "105855",
@@ -197610,8 +197658,8 @@
     "unit": "L",
     "unit_value": 4.1,
     "price": 17560.0,
-    "special_price": 9350.0,
-    "discount": 47.0,
+    "special_price": 9050.0,
+    "discount": 48.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -198634,10 +198682,10 @@
     "unit": "L",
     "unit_value": 7.2,
     "price": 26500.0,
-    "special_price": 18352.0,
-    "discount": 31.0,
+    "special_price": 17790.0,
+    "discount": 33.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   {
     "id": "113327",
@@ -208922,8 +208970,8 @@
     "unit": null,
     "unit_value": null,
     "price": 10850.0,
-    "special_price": 5950.0,
-    "discount": 45.0,
+    "special_price": 5690.0,
+    "discount": 48.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -209690,8 +209738,8 @@
     "unit": "L",
     "unit_value": 3.2,
     "price": 10500.0,
-    "special_price": 5290.0,
-    "discount": 50.0,
+    "special_price": 5090.0,
+    "discount": 52.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -211290,8 +211338,8 @@
     "unit": null,
     "unit_value": null,
     "price": 5930.0,
-    "special_price": 4056.0,
-    "discount": 32.0,
+    "special_price": 3990.0,
+    "discount": 33.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -211322,10 +211370,10 @@
     "unit": "L",
     "unit_value": 6.5,
     "price": 8000.0,
-    "special_price": 6044.0,
-    "discount": 24.0,
+    "special_price": 5890.0,
+    "discount": 26.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   {
     "id": "113597",
@@ -214857,11 +214905,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/t/e/tecno-camon-50-ultra-12-8-26-1.jpg",
     "unit": "g",
     "unit_value": 5.0,
-    "price": 59999.0,
-    "special_price": 56999.0,
-    "discount": 5.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "118118",
@@ -214889,11 +214937,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/t/e/tecno-pova-curve-2--20-8-26-1.jpg",
     "unit": "g",
     "unit_value": 5.0,
-    "price": 36999.0,
-    "special_price": 34099.0,
-    "discount": 8.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "121209",
@@ -215865,11 +215913,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/o/p/oppo-a6k-6gb-19-8-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 27999.0,
-    "special_price": 26299.0,
-    "discount": 6.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "120340",
@@ -216890,8 +216938,8 @@
     "unit": null,
     "unit_value": null,
     "price": 19999.0,
-    "special_price": 18499.0,
-    "discount": 8.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -216905,11 +216953,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/i/n/infinix-note-edge-8gb-19-8-26-1_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 30999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "115732",
@@ -216937,11 +216985,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/n/f/nfinix-note-60-8gb-19-8-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 44999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "116979",
@@ -217049,11 +217097,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/r/e/realme-note-60x-18-8-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 15999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "110290",
@@ -217097,11 +217145,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/r/e/realme-note-70-18-8-26-1_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 16999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "112390",
@@ -217113,11 +217161,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/r/e/realme-note-70-18-8-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 17999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "113827",
@@ -217386,8 +217434,8 @@
     "unit": "g",
     "unit_value": 5.0,
     "price": 89999.0,
-    "special_price": 86499.0,
-    "discount": 4.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -217418,10 +217466,10 @@
     "unit": "g",
     "unit_value": 5.0,
     "price": 79999.0,
-    "special_price": 69999.0,
-    "discount": 13.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "109918",
@@ -224985,11 +225033,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/c/-/c-to-l-14-5-26.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 1200.0,
+    "special_price": 699.0,
+    "discount": 42.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "120094",

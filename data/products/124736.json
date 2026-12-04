@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124736",
+    "sku": "BAFDW7ZBE",
+    "name": "Bajaj 1600W 5.7L Digital Air Fryer (DW 7)",
+    "slug": "bajaj-1600w-5-7l-digital-air-fryer-dw-7",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-7-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 5.7,
+    "price": 10540.0,
+    "special_price": 7480.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10540.0,
+      "special_price": 7480.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-04 07:00:00"
+    }
+  ]
+}

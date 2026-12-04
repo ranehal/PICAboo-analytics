@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124737",
+    "sku": "BAFDW9ZBE",
+    "name": "Bajaj 2700W 7.6L Digital Air Fryer (DW 9)",
+    "slug": "bajaj-2700w-7-6l-digital-air-fryer-dw-9",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/w/dw-9-3-dec-2026.jpg",
+    "unit": "L",
+    "unit_value": 7.6,
+    "price": 13640.0,
+    "special_price": 9680.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 13640.0,
+      "special_price": 9680.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-04 07:00:07"
+    }
+  ]
+}
