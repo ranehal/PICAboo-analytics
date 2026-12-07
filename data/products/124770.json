@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124770",
+    "sku": "38162NL01RYW",
+    "name": "Fastrack Gelato Men\u2019s Watch (38162NL01)",
+    "slug": "fastrack-gelato-men-s-watch-38162nl01",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/3/8/38162nl01-6-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5731.0,
+    "special_price": 4960.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5731.0,
+      "special_price": 4960.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:57"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124784",
+    "sku": "TTLWR846NRTPO",
+    "name": "TP-Link TL-WR846N 300Mbps Wireless Router",
+    "slug": "tp-link-tl-wr846n-300mbps-wireless-router",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/l/tl-wr846n-7-12-261.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2390.0,
+    "special_price": 1950.0,
+    "discount": 18.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2390.0,
+      "special_price": 1950.0,
+      "discount": 18.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "101611",
+    "sku": "AA21WHGLO",
+    "name": "Asus A21 MicroATX Gaming PC Case - White",
+    "slug": "asus-a21-microatx-gaming-pc-case-white",
+    "category_id": "167",
+    "category_name": "Computer Casing",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/s/asus-a21-micro-atx-white-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 11800.0,
+    "special_price": 10549.0,
+    "discount": 11.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 11800.0,
+      "special_price": 10549.0,
+      "discount": 11.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

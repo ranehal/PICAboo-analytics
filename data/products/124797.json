@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124797",
+    "sku": "DFGB2HMEL",
+    "name": "Dorfen Stainless Steel Panel Gas Stove with 2 Burners (DF-GB2H)",
+    "slug": "dorfen-stainless-steel-panel-gas-stove-with-2-burners-df-gb2h",
+    "category_id": "165",
+    "category_name": "Gas Burner",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/f/df-gb2h--7-12-26.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 15900.0,
+    "special_price": 13978.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 15900.0,
+      "special_price": 13978.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:52"
+    }
+  ]
+}

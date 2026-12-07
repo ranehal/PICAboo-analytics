@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124802",
+    "sku": "TH7020CTPO",
+    "name": "TP-Link 7-in-1 USB Type-C HDMI SD and TF Hub (UH7020C)",
+    "slug": "tp-link-7-in-1-usb-type-c-hdmi-sd-and-tf-hub-uh7020c",
+    "category_id": "131",
+    "category_name": "USB Ports & Hubs",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/u/h/uh7020c-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2890.0,
+    "special_price": 2390.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2890.0,
+      "special_price": 2390.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:59"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "110506",
+    "sku": "APA279CRVMGLO",
+    "name": "Asus ProArt Display PA279CRV 27\" 4K UHD Professional Monitor",
+    "slug": "asus-proart-display-pa279crv-27-4k-uhd-professional-monitor",
+    "category_id": "47",
+    "category_name": "Monitor",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/p/a/pa279crv-proart-29-5-25-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 84000.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 84000.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:39"
+    }
+  ]
+}

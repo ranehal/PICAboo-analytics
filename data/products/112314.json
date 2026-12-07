@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "112314",
+    "sku": "AH3GHGLO",
+    "name": "Asus TUF Gaming H3 Gaming Headset-Gun Metal",
+    "slug": "asus-tuf-gaming-h3-gaming-headset-gun-metal",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/g/a/gaming-h3--18-8-25-3.jpg",
+    "unit": "g",
+    "unit_value": 3.0,
+    "price": 4300.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4300.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:37"
+    }
+  ]
+}

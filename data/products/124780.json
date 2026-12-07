@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124780",
+    "sku": "HP90GSBD",
+    "name": "HOCO Electric Portable Foot Dermabrasion Device (HP90)",
+    "slug": "hoco-electric-portable-foot-dermabrasion-device-hp90",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/p/hp90-7-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2130.0,
+    "special_price": 1320.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2130.0,
+      "special_price": 1320.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:27:31"
+    }
+  ]
+}

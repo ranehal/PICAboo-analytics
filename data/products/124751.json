@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124751",
+    "sku": "ZAFHTGDX",
+    "name": "Zeblaze Aura Screenless Fitness Tracker (DS500)",
+    "slug": "zeblaze-aura-screenless-fitness-tracker",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/s/ds500-5-dec-2026.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5040.0,
+    "special_price": 3580.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5040.0,
+      "special_price": 3580.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:23:12"
+    }
+  ]
+}

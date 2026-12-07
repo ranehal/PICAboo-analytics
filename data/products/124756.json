@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124756",
+    "sku": "PDST070000SHL",
+    "name": "Philips 1350W Heavy Weight Dry Iron (DST0700/00)",
+    "slug": "philips-1350w-heavy-weight-dry-iron-dst0700-00",
+    "category_id": "86",
+    "category_name": "Iron",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/s/dst0700-6-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4000.0,
+    "special_price": 3150.0,
+    "discount": 21.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4000.0,
+      "special_price": 3150.0,
+      "discount": 21.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:49"
+    }
+  ]
+}

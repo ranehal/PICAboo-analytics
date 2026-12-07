@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124747",
+    "sku": "HH32S80EFXHRB",
+    "name": "Haier 32 Inch QLED FHD Google TV (H32S80EFX)",
+    "slug": "haier-32-inch-fhd-google-tv-h32s80efx",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/a/haier-32-inch-qled-fhd-google-tv-_h32s80gfx_-10-29-26-2.png",
+    "unit": null,
+    "unit_value": null,
+    "price": 32400.0,
+    "special_price": 29900.0,
+    "discount": 8.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 32400.0,
+      "special_price": 29900.0,
+      "discount": 8.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:25"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124811",
+    "sku": "TD210TPO",
+    "name": "TP-Link Tapo D210 Video Doorbell Camera",
+    "slug": "tp-link-tapo-d210-video-doorbell-camera",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/2/d210-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8490.0,
+    "special_price": 7090.0,
+    "discount": 16.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8490.0,
+      "special_price": 7090.0,
+      "discount": 16.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:34"
+    }
+  ]
+}

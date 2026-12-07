@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "73631",
+    "sku": "FNG3123SM02CRYW",
+    "name": "Fastrack NG3123SM02C Stainless Steel Men\u2019s Watch",
+    "slug": "fastrack-ng3123sm02c-stainless-steel-men-s-watch",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/3/1/3123.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4750.0,
+    "special_price": 4110.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4750.0,
+      "special_price": 4110.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:30"
+    }
+  ]
+}

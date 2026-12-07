@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/d/f/df-gb2c-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 15100.0,
-    "special_price": 12190.0,
-    "discount": 19.0,
+    "price": 13800.0,
+    "special_price": 12132.0,
+    "discount": 12.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -715,6 +715,13 @@
       "discount": 19.0,
       "stock_available": 1,
       "scraped_at": "2026-12-04 07:00:25"
+    },
+    {
+      "price": 13800.0,
+      "special_price": 12132.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:56"
     }
   ]
 }

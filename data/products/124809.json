@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124809",
+    "sku": "TUH3020CTPO",
+    "name": "TP-Link USB Type-C 3-in-1 Hub (UH3020C)",
+    "slug": "tp-link-usb-type-c-3-in-1-hub-uh3020c",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/u/h/uh3020c-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1890.0,
+    "special_price": 1580.0,
+    "discount": 16.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1890.0,
+      "special_price": 1580.0,
+      "discount": 16.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:17"
+    }
+  ]
+}

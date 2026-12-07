@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124810",
+    "sku": "HP38GSB",
+    "name": "Hoco Electric Nose Hair Trimmer (HP38)",
+    "slug": "hoco-electric-nose-hair-trimmer-hp38",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/p/hp38-7-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1110.0,
+    "special_price": 690.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1110.0,
+      "special_price": 690.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:27:31"
+    }
+  ]
+}

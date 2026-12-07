@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124762",
+    "sku": "GGMO30LGZO",
+    "name": "Gazi Smiss 30L Microwave Oven (GMO-30L)",
+    "slug": "gazi-smiss-30l-microwave-oven-gmo-30l",
+    "category_id": "68",
+    "category_name": "Oven",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/g/m/gmo-30l-6-12-26-1.jpg",
+    "unit": "L",
+    "unit_value": 30.0,
+    "price": 32400.0,
+    "special_price": 26703.0,
+    "discount": 18.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 32400.0,
+      "special_price": 26703.0,
+      "discount": 18.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:17"
+    }
+  ]
+}

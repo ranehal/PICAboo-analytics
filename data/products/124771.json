@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124771",
+    "sku": "6280SM01RYW",
+    "name": "Fastrack Stunners Silver Dial Women's Watch (6280SM01)",
+    "slug": "fastrack-stunners-silver-dial-women-s-watch-6280sm01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/2/6280sm01-6-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5100.0,
+    "special_price": 4420.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5100.0,
+      "special_price": 4420.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:27:31"
+    }
+  ]
+}

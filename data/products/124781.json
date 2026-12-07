@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124781",
+    "sku": "TP6AC1200RTPO",
+    "name": "TP-Link Archer C6U AC1200 Dual-Band Gigabit WiFi Router",
+    "slug": "tp-link-archer-c6u-ac1200-dual-band-gigabit-wifi-router",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/6/c6u-ac1200-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5590.0,
+    "special_price": 4630.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5590.0,
+      "special_price": 4630.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

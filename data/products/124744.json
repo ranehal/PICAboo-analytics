@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124744",
+    "sku": "HF18RHGSB",
+    "name": "Havells Fiesta 1800W Fan Room Heater",
+    "slug": "havells-fiesta-1800w-fan-room-heater",
+    "category_id": "308",
+    "category_name": "Room Heater",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/f/i/fiesta-5-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7990.0,
+    "special_price": 5170.0,
+    "discount": 35.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7990.0,
+      "special_price": 5170.0,
+      "discount": 35.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:40"
+    }
+  ]
+}

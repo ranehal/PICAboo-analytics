@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124808",
+    "sku": "TUH5020CTPO",
+    "name": "TP-Link 5-in-1 USB Type-C HDMI Hub (UH5020C)",
+    "slug": "tp-link-5-in-1-usb-type-c-hdmi-hub-uh5020c",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/u/h/uh5020c-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2290.0,
+    "special_price": 1910.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2290.0,
+      "special_price": 1910.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

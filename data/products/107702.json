@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "107702",
+    "sku": "AA302H1G2GLO",
+    "name": "ASUS TUF A302 H1 Gen II Headset",
+    "slug": "asus-tuf-a302-h1-gen-ii-headset",
+    "category_id": "324",
+    "category_name": "Headset",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/3/a302-5-2-25-1.jpg",
+    "unit": "g",
+    "unit_value": 1.0,
+    "price": 6500.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6500.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:47"
+    }
+  ]
+}

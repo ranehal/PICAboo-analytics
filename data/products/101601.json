@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "101601",
+    "sku": "FDG23RSGLO",
+    "name": "Asus ROG Eye S 1080p\u00a0Webcam",
+    "slug": "asus-rog-eye-s-webcam",
+    "category_id": "57",
+    "category_name": "Webcam",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/c/wc---18-4-24---1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 10990.0,
+    "special_price": 10549.0,
+    "discount": 4.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10990.0,
+      "special_price": 10549.0,
+      "discount": 4.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:49"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124787",
+    "sku": "DFGB3GMEL",
+    "name": "Dorfen Marble Panel Gas Stove with 3 Burners (DF-GB3G)",
+    "slug": "dorfen-marble-panel-gas-stove-with-3-burners-df-gb3g",
+    "category_id": "165",
+    "category_name": "Gas Burner",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/f/df-gb3g-7-12-26.jpg",
+    "unit": "g",
+    "unit_value": 3.0,
+    "price": 19500.0,
+    "special_price": 17143.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 19500.0,
+      "special_price": 17143.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:21:52"
+    }
+  ]
+}

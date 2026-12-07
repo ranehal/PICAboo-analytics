@@ -10,10 +10,10 @@
     "unit": "g",
     "unit_value": 3407.0,
     "price": 173000.0,
-    "special_price": 172500.0,
+    "special_price": 172600.0,
     "discount": 0.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -274,6 +274,13 @@
       "discount": 0.0,
       "stock_available": 1,
       "scraped_at": "2026-10-14 03:33:58"
+    },
+    {
+      "price": 173000.0,
+      "special_price": 172600.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:08"
     }
   ]
 }

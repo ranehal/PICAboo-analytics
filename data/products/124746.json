@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124746",
+    "sku": "ORAX9PGDX",
+    "name": "OLAX 300Mbps 4G LTE Wi-Fi Router (AX9 Pro)",
+    "slug": "olax-300mbps-4g-lte-wi-fi-router-ax9-pro",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/x/ax9-pro-5-dec-2026.jpg",
+    "unit": "g",
+    "unit_value": 4.0,
+    "price": 8220.0,
+    "special_price": 5830.0,
+    "discount": 29.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8220.0,
+      "special_price": 5830.0,
+      "discount": 29.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

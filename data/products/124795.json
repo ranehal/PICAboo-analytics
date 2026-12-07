@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124795",
+    "sku": "HP36GSB",
+    "name": "Hoco 3-in-1 Electric Grooming Trimmer and Shaving Set (HP36)",
+    "slug": "hoco-3-in-1-electric-grooming-trimmer-and-shaving-set-hp36",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/p/hp36-7-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3420.0,
+    "special_price": 2130.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3420.0,
+      "special_price": 2130.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:27:31"
+    }
+  ]
+}

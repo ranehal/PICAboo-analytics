@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "101610",
+    "sku": "AA21BLGLO",
+    "name": "Asus A21 MicroATX Gaming PC Case - Black",
+    "slug": "asus-a21-microatx-gaming-pc-case-black",
+    "category_id": "167",
+    "category_name": "Computer Casing",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/s/asus-a21-micro-atx-gaming--1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 10500.0,
+    "special_price": 9990.0,
+    "discount": 5.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10500.0,
+      "special_price": 9990.0,
+      "discount": 5.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

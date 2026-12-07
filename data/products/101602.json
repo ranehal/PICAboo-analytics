@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "101602",
+    "sku": "AAEC38FSGLO",
+    "name": "Asus C3 1080p Webcam",
+    "slug": "asus-c3-1080p-webcam",
+    "category_id": "57",
+    "category_name": "Webcam",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/3/c3-0-18-24-1---1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7200.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7200.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:49"
+    }
+  ]
+}

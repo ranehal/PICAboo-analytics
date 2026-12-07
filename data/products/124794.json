@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124794",
+    "sku": "TT2EAC600LCTPO",
+    "name": "TP-Link Archer T2E AC600 Dual Band Wi-Fi LAN Card",
+    "slug": "tp-link-archer-t2e-ac600-dual-band-wi-fi-lan-card",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/r/archer-t2e-7-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1990.0,
+    "special_price": 1620.0,
+    "discount": 19.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1990.0,
+      "special_price": 1620.0,
+      "discount": 19.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124788",
+    "sku": "TTLMR6500VRTPO",
+    "name": "TP-Link TL-MR6500v 300Mbps 4G LTE Router",
+    "slug": "tp-link-tl-mr6500v-300mbps-4g-lte-router",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/l/tl-mr6500v-7-12-26-1.jpg",
+    "unit": "g",
+    "unit_value": 4.0,
+    "price": 9190.0,
+    "special_price": 7630.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9190.0,
+      "special_price": 7630.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:26:00"
+    }
+  ]
+}

@@ -88,14 +88,14 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 395
+    "prod_count": 410
   },
   {
     "id": "167",
     "name": "Computer Casing",
     "slug": "computer-case",
     "parent_id": "20",
-    "prod_count": 2
+    "prod_count": 4
   },
   {
     "id": "4",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1020
+    "prod_count": 1022
   },
   {
     "id": "4312",
@@ -228,7 +228,7 @@
     "name": "Fan",
     "slug": "fan",
     "parent_id": "7",
-    "prod_count": 228
+    "prod_count": 229
   },
   {
     "id": "73",
@@ -249,7 +249,7 @@
     "name": "Gas Burner",
     "slug": "gas-stove",
     "parent_id": "7",
-    "prod_count": 82
+    "prod_count": 86
   },
   {
     "id": "3482",
@@ -277,7 +277,7 @@
     "name": "Gimbal",
     "slug": "gimbal",
     "parent_id": "197",
-    "prod_count": 19
+    "prod_count": 20
   },
   {
     "id": "337",
@@ -354,7 +354,7 @@
     "name": "Headset",
     "slug": "headphone-headset",
     "parent_id": "20",
-    "prod_count": 90
+    "prod_count": 91
   },
   {
     "id": "3984",
@@ -452,7 +452,7 @@
     "name": "Iron",
     "slug": "iron",
     "parent_id": "7",
-    "prod_count": 79
+    "prod_count": 81
   },
   {
     "id": "156",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 603
+    "prod_count": 616
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2142
+    "prod_count": 2154
   },
   {
     "id": "3480",
@@ -557,14 +557,14 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 266
+    "prod_count": 267
   },
   {
     "id": "47",
     "name": "Monitor",
     "slug": "monitor",
     "parent_id": "20",
-    "prod_count": 87
+    "prod_count": 89
   },
   {
     "id": "46",
@@ -585,7 +585,7 @@
     "name": "Mouse & Keyboard",
     "slug": "mouse",
     "parent_id": "20",
-    "prod_count": 221
+    "prod_count": 222
   },
   {
     "id": "4036",
@@ -655,14 +655,14 @@
     "name": "Others Accessories",
     "slug": "others-accessories",
     "parent_id": "20",
-    "prod_count": 63
+    "prod_count": 64
   },
   {
     "id": "68",
     "name": "Oven",
     "slug": "microwave-oven",
     "parent_id": "7",
-    "prod_count": 121
+    "prod_count": 127
   },
   {
     "id": "4561",
@@ -690,7 +690,7 @@
     "name": "Power Bank",
     "slug": "power-bank",
     "parent_id": "197",
-    "prod_count": 358
+    "prod_count": 359
   },
   {
     "id": "3135",
@@ -739,7 +739,7 @@
     "name": "Room Heater",
     "slug": "room-heater",
     "parent_id": "7",
-    "prod_count": 21
+    "prod_count": 24
   },
   {
     "id": "325",
@@ -816,7 +816,7 @@
     "name": "Shaver & Trimmer",
     "slug": "shaver-trimmer",
     "parent_id": "1837",
-    "prod_count": 181
+    "prod_count": 182
   },
   {
     "id": "3593",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 448
+    "prod_count": 449
   },
   {
     "id": "1765",
@@ -956,14 +956,14 @@
     "name": "Television",
     "slug": "television",
     "parent_id": "",
-    "prod_count": 224
+    "prod_count": 226
   },
   {
     "id": "418",
     "name": "Tools & Hardware",
     "slug": "tools-hardware",
     "parent_id": "7",
-    "prod_count": 254
+    "prod_count": 255
   },
   {
     "id": "3476",
@@ -991,7 +991,7 @@
     "name": "USB Ports & Hubs",
     "slug": "usb-ports-hubs",
     "parent_id": "20",
-    "prod_count": 50
+    "prod_count": 51
   },
   {
     "id": "4609",
@@ -1054,7 +1054,7 @@
     "name": "Webcam",
     "slug": "webcam",
     "parent_id": "20",
-    "prod_count": 18
+    "prod_count": 20
   },
   {
     "id": "4555",
@@ -1075,14 +1075,14 @@
     "name": "Women's Watches",
     "slug": "womens-watch",
     "parent_id": "1837",
-    "prod_count": 457
+    "prod_count": 458
   },
   {
     "id": "239",
     "name": "Xiaomi",
     "slug": "xiaomi",
     "parent_id": "171",
-    "prod_count": 19
+    "prod_count": 20
   },
   {
     "id": "4558",

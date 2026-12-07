@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "82420",
+    "sku": "APADPA279CVGLO",
+    "name": "ASUS ProArt Display PA279CV 27-inch IPS 4K UHD 100% sRGB, 100% Rec. 709, Color Accuracy \u0394E < 2, Calman Verified, USB-C Professional Monitor",
+    "slug": "asus-proart-display-pa279cv-27-inch-ips-4k-uhd-professional-monitor",
+    "category_id": "47",
+    "category_name": "Monitor",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/s/asus-proart-display-pa279cv-27-inch-ips-4k-uhd-professional-monitor11.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 75000.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 75000.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-07 10:25:39"
+    }
+  ]
+}
