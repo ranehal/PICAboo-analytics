@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 410
+    "prod_count": 412
   },
   {
     "id": "167",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 616
+    "prod_count": 619
   },
   {
     "id": "3915",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 267
+    "prod_count": 268
   },
   {
     "id": "47",
@@ -851,7 +851,7 @@
     "name": "Smart Gadget",
     "slug": "smart-gadgets",
     "parent_id": "197",
-    "prod_count": 176
+    "prod_count": 177
   },
   {
     "id": "3842",

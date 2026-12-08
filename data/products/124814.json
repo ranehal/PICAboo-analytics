@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124814",
+    "sku": "HP63GSB",
+    "name": "Hoco Portable Oral Irrigator (HP63)",
+    "slug": "hoco-portable-oral-irrigator-hp63",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/p/hp63-7-12-2026.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4070.0,
+    "special_price": 2530.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4070.0,
+      "special_price": 2530.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-08 03:49:09"
+    }
+  ]
+}

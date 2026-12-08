@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124816",
+    "sku": "HP51GSB",
+    "name": "Hoco Portable Handheld Massage Gun (HP51)",
+    "slug": "hoco-portable-handheld-massage-gun-hp51",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/p/hp51-7-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4260.0,
+    "special_price": 2650.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4260.0,
+      "special_price": 2650.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-08 03:47:52"
+    }
+  ]
+}

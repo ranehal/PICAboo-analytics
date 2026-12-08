@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124818",
+    "sku": "HI42GSB",
+    "name": "Hoco Mobile portable WiFi (HI42)",
+    "slug": "hoco-mobile-portable-wifi-hi42",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/i/hi42-7-12-2026.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4350.0,
+    "special_price": 2700.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4350.0,
+      "special_price": 2700.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-08 03:47:28"
+    }
+  ]
+}

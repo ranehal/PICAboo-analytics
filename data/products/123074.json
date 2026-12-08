@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "123074",
+    "sku": "HOE103RYW",
+    "name": "Hoco E103 Dual Anti-lost Device Tracker (Android & iOS Support)",
+    "slug": "hoco-e103-dual-anti-lost-device-tracker-android-ios-support",
+    "category_id": "2299",
+    "category_name": "Smart Gadget",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/e/1/e103-01-500x500-removebg-preview.png",
+    "unit": null,
+    "unit_value": null,
+    "price": 1020.0,
+    "special_price": 630.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1020.0,
+      "special_price": 630.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-08 03:45:38"
+    }
+  ]
+}
