@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124820",
+    "sku": "WVR7551WAD",
+    "name": "Wadfow Cordless Handheld Spot Cleaner (WVR7551)",
+    "slug": "wadfow-cordless-handheld-spot-cleaner-wvr7551",
+    "category_id": "2257",
+    "category_name": "Others",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/h/whatsapp_image_2026-12-08_at_11.12.04_am.jpeg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7950.0,
+    "special_price": 6990.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7950.0,
+      "special_price": 6990.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-09 03:40:09"
+    }
+  ]
+}

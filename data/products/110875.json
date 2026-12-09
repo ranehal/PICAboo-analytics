@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/n/f/nf9248l-bbb-18-6-25_1.jpg",
     "unit": "L",
     "unit_value": 9248.0,
-    "price": 2050.0,
-    "special_price": 0.0,
-    "discount": 0.0,
+    "price": 2390.0,
+    "special_price": 2090.0,
+    "discount": 13.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -638,6 +638,13 @@
       "discount": 0.0,
       "stock_available": 1,
       "scraped_at": "2026-12-08 03:49:08"
+    },
+    {
+      "price": 2390.0,
+      "special_price": 2090.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-09 03:45:41"
     }
   ]
 }

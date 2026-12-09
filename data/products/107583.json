@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "107583",
+    "sku": "RMMWAMGLO",
+    "name": "Rapoo MT760 MINI Multi-mode Wireless Mouse",
+    "slug": "rapoo-mt760-mini-multi-mode-wireless-mouse",
+    "category_id": "61",
+    "category_name": "Mouse & Keyboard",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/i/mini-2-2-25--1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5500.0,
+    "special_price": 4840.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5500.0,
+      "special_price": 4840.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-09 03:43:30"
+    }
+  ]
+}

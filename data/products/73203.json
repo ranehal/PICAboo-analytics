@@ -10,7 +10,7 @@
     "unit": "pack",
     "unit_value": 2.0,
     "price": 8990.0,
-    "special_price": 7510.0,
+    "special_price": 7590.0,
     "discount": 16.0,
     "stock_available": 1,
     "is_atl": 0
@@ -92,6 +92,13 @@
       "discount": 16.0,
       "stock_available": 1,
       "scraped_at": "2026-12-08 03:46:52"
+    },
+    {
+      "price": 8990.0,
+      "special_price": 7590.0,
+      "discount": 16.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-09 03:43:17"
     }
   ]
 }

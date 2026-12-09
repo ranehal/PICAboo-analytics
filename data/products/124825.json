@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124825",
+    "sku": "AM31ADR",
+    "name": "Acefast M31 22.5W 10000mAh Wireless Charging Power Bank",
+    "slug": "acefast-m31-22-5w-10000mah-wireless-charging-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/c/acefast-m31-8-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2150.0,
+    "special_price": 1870.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2150.0,
+      "special_price": 1870.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-09 03:42:03"
+    }
+  ]
+}
