@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124852",
+    "sku": "H658GB128GB",
+    "name": "Helio 65 8GB/128GB",
+    "slug": "helio-65-8gb-128gb",
+    "category_id": "171",
+    "category_name": "Smartphones ",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/e/helio-65-6gb-128gb-11-15-26-14.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-12-10 00:35:58"
+    }
+  ]
+}

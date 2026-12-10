@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124844",
+    "sku": "WWiG025ADR",
+    "name": "WiWU Cube 45W 2C PD Fast Charge Travel Adapter Combo (Wi-G025)",
+    "slug": "wiwu-cube-45w-2c-pd-fast-charge-travel-adapter-combo-wi-g025",
+    "category_id": "201",
+    "category_name": "Charger & Adapter",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/i/wi-g025-9-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2100.0,
+    "special_price": 1827.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2100.0,
+      "special_price": 1827.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-10 00:41:24"
+    }
+  ]
+}

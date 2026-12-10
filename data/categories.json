@@ -32,7 +32,7 @@
     "name": "Air Purifier",
     "slug": "air-purifier",
     "parent_id": "7",
-    "prod_count": 63
+    "prod_count": 64
   },
   {
     "id": "3926",
@@ -67,7 +67,7 @@
     "name": "Charger & Adapter",
     "slug": "charger",
     "parent_id": "197",
-    "prod_count": 526
+    "prod_count": 529
   },
   {
     "id": "3565",
@@ -158,7 +158,7 @@
     "name": "Data Cable",
     "slug": "data-cable",
     "parent_id": "197",
-    "prod_count": 498
+    "prod_count": 499
   },
   {
     "id": "122",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1022
+    "prod_count": 1023
   },
   {
     "id": "4312",
@@ -480,7 +480,7 @@
     "name": "LG",
     "slug": "lg-washing-machine",
     "parent_id": "66",
-    "prod_count": 0
+    "prod_count": 1
   },
   {
     "id": "18",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 269
+    "prod_count": 270
   },
   {
     "id": "47",
@@ -879,7 +879,7 @@
     "name": "Smartphones ",
     "slug": "smartphone",
     "parent_id": "",
-    "prod_count": 105
+    "prod_count": 106
   },
   {
     "id": "3475",
@@ -977,7 +977,7 @@
     "name": "True Wireless Earbuds",
     "slug": "true-wireless-earbud",
     "parent_id": "197",
-    "prod_count": 539
+    "prod_count": 542
   },
   {
     "id": "460",

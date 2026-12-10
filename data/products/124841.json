@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124841",
+    "sku": "WO502WEADR",
+    "name": "WiWU O502 Openbuds Clip-On Wireless Earbuds",
+    "slug": "wiwu-o502-openbuds-clip-on-wireless-earbuds",
+    "category_id": "2057",
+    "category_name": "True Wireless Earbuds",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/5/o502-9-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2750.0,
+    "special_price": 2392.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2750.0,
+      "special_price": 2392.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-10 00:39:35"
+    }
+  ]
+}

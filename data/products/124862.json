@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124862",
+    "sku": "WWiUA017AADR",
+    "name": "WiWU Wi-UA017 10A 2500W Nano Compact Universal Travel Adapter",
+    "slug": "wiwu-wi-ua017-10a-2500w-nano-compact-universal-travel-adapter",
+    "category_id": "201",
+    "category_name": "Charger & Adapter",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/i/wi-ua017-9-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1800.0,
+    "special_price": 1566.0,
+    "discount": 13.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1800.0,
+      "special_price": 1566.0,
+      "discount": 13.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-10 00:40:25"
+    }
+  ]
+}

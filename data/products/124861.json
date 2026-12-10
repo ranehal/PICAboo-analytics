@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124861",
+    "sku": "AC072010PNE",
+    "name": "Philips PureProtect Lite 700 Series Air Purifier (AC0720/10)",
+    "slug": "philips-pureprotect-lite-700-series-air-purifier-ac0720-10",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/c/ac0720-9-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 39600.0,
+    "special_price": 32990.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 39600.0,
+      "special_price": 32990.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-10 00:36:36"
+    }
+  ]
+}
