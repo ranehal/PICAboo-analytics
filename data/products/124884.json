@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124884",
+    "sku": "S124SSSSO",
+    "name": "Smart 2 Ton Non-Inverter Split Type Air Conditioner (SEA-124SS)",
+    "slug": "smart-2-ton-non-inverter-split-type-air-conditioner-sea-124ss",
+    "category_id": "64",
+    "category_name": "Air Conditioner",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/e/sea-124ss-10-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 93900.0,
+    "special_price": 58420.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 93900.0,
+      "special_price": 58420.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:26:06"
+    }
+  ]
+}

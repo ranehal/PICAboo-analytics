@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124870",
+    "sku": "HH65M80GUXHRB",
+    "name": "Haier 65 Inch Mini LED 4K UHD Google TV (H65M80GUX)",
+    "slug": "haier-65-inch-mini-led-4k-uhd-google-tv-h65m80gux",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/_/h/_h65m80fux_-29-10-26-1.png",
+    "unit": "g",
+    "unit_value": 80.0,
+    "price": 145900.0,
+    "special_price": 119900.0,
+    "discount": 18.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 145900.0,
+      "special_price": 119900.0,
+      "discount": 18.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:26:21"
+    }
+  ]
+}

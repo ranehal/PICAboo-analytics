@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124877",
+    "sku": "USCD245PBADR",
+    "name": "USAMS CD245 1200mAh Apple Watch Wireless Charger Power Bank",
+    "slug": "usams-cd245-1200mah-apple-watch-wireless-charger-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/d/cd245-10-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1150.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1150.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:29:31"
+    }
+  ]
+}

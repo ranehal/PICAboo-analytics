@@ -9,9 +9,9 @@
     "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/4/h43s80gfx-18-10-26-6.jpg",
     "unit": "g",
     "unit_value": 80.0,
-    "price": 57900.0,
-    "special_price": 35990.0,
-    "discount": 38.0,
+    "price": 46900.0,
+    "special_price": 34990.0,
+    "discount": 25.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -323,6 +323,13 @@
       "discount": 38.0,
       "stock_available": 1,
       "scraped_at": "2026-12-10 00:36:08"
+    },
+    {
+      "price": 46900.0,
+      "special_price": 34990.0,
+      "discount": 25.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:26:21"
     }
   ]
 }

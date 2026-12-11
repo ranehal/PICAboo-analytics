@@ -18,7 +18,7 @@
     "name": "Air Conditioner",
     "slug": "air-conditioner",
     "parent_id": "7",
-    "prod_count": 37
+    "prod_count": 44
   },
   {
     "id": "2936",
@@ -46,7 +46,7 @@
     "name": "Bluetooth Headphone",
     "slug": "bluetooth-headphone",
     "parent_id": "197",
-    "prod_count": 302
+    "prod_count": 304
   },
   {
     "id": "148",
@@ -67,7 +67,7 @@
     "name": "Charger & Adapter",
     "slug": "charger",
     "parent_id": "197",
-    "prod_count": 529
+    "prod_count": 530
   },
   {
     "id": "3565",
@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 412
+    "prod_count": 413
   },
   {
     "id": "167",
@@ -158,7 +158,7 @@
     "name": "Data Cable",
     "slug": "data-cable",
     "parent_id": "197",
-    "prod_count": 499
+    "prod_count": 501
   },
   {
     "id": "122",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1023
+    "prod_count": 1024
   },
   {
     "id": "4312",
@@ -249,7 +249,7 @@
     "name": "Gas Burner",
     "slug": "gas-stove",
     "parent_id": "7",
-    "prod_count": 86
+    "prod_count": 87
   },
   {
     "id": "3482",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 270
+    "prod_count": 272
   },
   {
     "id": "47",
@@ -655,7 +655,7 @@
     "name": "Others Accessories",
     "slug": "others-accessories",
     "parent_id": "20",
-    "prod_count": 64
+    "prod_count": 66
   },
   {
     "id": "68",
@@ -690,7 +690,7 @@
     "name": "Power Bank",
     "slug": "power-bank",
     "parent_id": "197",
-    "prod_count": 365
+    "prod_count": 366
   },
   {
     "id": "3135",
@@ -739,7 +739,7 @@
     "name": "Room Heater",
     "slug": "room-heater",
     "parent_id": "7",
-    "prod_count": 24
+    "prod_count": 26
   },
   {
     "id": "325",
@@ -907,7 +907,7 @@
     "name": "Speaker",
     "slug": "bluetooth-speaker",
     "parent_id": "197",
-    "prod_count": 259
+    "prod_count": 260
   },
   {
     "id": "4046",
@@ -956,7 +956,7 @@
     "name": "Television",
     "slug": "television",
     "parent_id": "",
-    "prod_count": 227
+    "prod_count": 228
   },
   {
     "id": "418",

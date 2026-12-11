@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124867",
+    "sku": "WFGB07EADR",
+    "name": "WiWU Freelance GB07 Bluetooth Neckband Earphones",
+    "slug": "wiwu-freelance-gb07-bluetooth-neckband-earphones",
+    "category_id": "2528",
+    "category_name": "Bluetooth Headphone",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/g/b/gb07--10-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1450.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1450.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:28:53"
+    }
+  ]
+}

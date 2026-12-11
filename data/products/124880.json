@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124880",
+    "sku": "DHILM19L200NEXL",
+    "name": "Dahua 19.5 Inch Monitor (DHI-LM19-L200N)",
+    "slug": "dahua-19-5-inch-monitor-dhi-lm19-l200n",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/h/dhi-lm19-l200n-10-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9810.0,
+    "special_price": 8175.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9810.0,
+      "special_price": 8175.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:30:21"
+    }
+  ]
+}

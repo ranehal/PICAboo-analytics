@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124869",
+    "sku": "WZM015ADR",
+    "name": "WiWU ZM-015 Foldable Aluminum Laptop Stand",
+    "slug": "wiwu-zm-015-foldable-aluminum-laptop-stand",
+    "category_id": "1983",
+    "category_name": "Others Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/z/m/zm-015-10-12-62-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1250.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1250.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:31:12"
+    }
+  ]
+}

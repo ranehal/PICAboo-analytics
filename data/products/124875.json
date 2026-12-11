@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124875",
+    "sku": "GH8202MLPGGZO",
+    "name": "Gazi GH-8202M Smiss Gas Stove (LPG)",
+    "slug": "gazi-gh-8202m-smiss-gas-stove-lpg",
+    "category_id": "165",
+    "category_name": "Gas Burner",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/-/h-8202m-10-12-26.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 16800.0,
+    "special_price": 13290.0,
+    "discount": 21.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 16800.0,
+      "special_price": 13290.0,
+      "discount": 21.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:27:05"
+    }
+  ]
+}

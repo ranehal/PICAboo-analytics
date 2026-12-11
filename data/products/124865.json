@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124865",
+    "sku": "WWM009ADR",
+    "name": "WiWU Wi-WM009 Dual AI Noise-Canceling Wireless Lavalier Microphone",
+    "slug": "wiwu-wi-wm009-dual-ai-noise-canceling-wireless-lavalier-microphone",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/i/wi-wm009-10-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2500.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2500.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:34:52"
+    }
+  ]
+}

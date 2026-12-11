@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124882",
+    "sku": "S118SSSSO",
+    "name": "Smart 1.5 Ton Non-Inverter Split Type Air Conditioner (SEA-118SS)",
+    "slug": "smart-1-5-ton-non-inverter-split-type-air-conditioner-sea-118ss",
+    "category_id": "64",
+    "category_name": "Air Conditioner",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/e/sea-118ss-10-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 75900.0,
+    "special_price": 47970.0,
+    "discount": 37.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 75900.0,
+      "special_price": 47970.0,
+      "discount": 37.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-11 23:26:06"
+    }
+  ]
+}
