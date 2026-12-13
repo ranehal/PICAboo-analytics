@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/y/9/y990-15.7.24..jpg",
     "unit": null,
     "unit_value": null,
-    "price": 9649.0,
-    "special_price": 7699.0,
-    "discount": 20.0,
+    "price": 8800.0,
+    "special_price": 7999.0,
+    "discount": 9.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -148,6 +148,13 @@
       "discount": 20.0,
       "stock_available": 1,
       "scraped_at": "2026-08-25 08:32:25"
+    },
+    {
+      "price": 8800.0,
+      "special_price": 7999.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:16:39"
     }
   ]
 }

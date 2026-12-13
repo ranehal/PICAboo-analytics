@@ -46,7 +46,7 @@
     "name": "Bluetooth Headphone",
     "slug": "bluetooth-headphone",
     "parent_id": "197",
-    "prod_count": 306
+    "prod_count": 308
   },
   {
     "id": "148",
@@ -67,7 +67,7 @@
     "name": "Charger & Adapter",
     "slug": "charger",
     "parent_id": "197",
-    "prod_count": 531
+    "prod_count": 537
   },
   {
     "id": "3565",
@@ -158,7 +158,7 @@
     "name": "Data Cable",
     "slug": "data-cable",
     "parent_id": "197",
-    "prod_count": 502
+    "prod_count": 504
   },
   {
     "id": "122",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1024
+    "prod_count": 1025
   },
   {
     "id": "4312",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 619
+    "prod_count": 620
   },
   {
     "id": "3915",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 275
+    "prod_count": 276
   },
   {
     "id": "47",
@@ -739,7 +739,7 @@
     "name": "Room Heater",
     "slug": "room-heater",
     "parent_id": "7",
-    "prod_count": 26
+    "prod_count": 29
   },
   {
     "id": "325",
@@ -907,7 +907,7 @@
     "name": "Speaker",
     "slug": "bluetooth-speaker",
     "parent_id": "197",
-    "prod_count": 260
+    "prod_count": 261
   },
   {
     "id": "4046",
@@ -977,7 +977,7 @@
     "name": "True Wireless Earbuds",
     "slug": "true-wireless-earbud",
     "parent_id": "197",
-    "prod_count": 542
+    "prod_count": 543
   },
   {
     "id": "460",
@@ -1068,7 +1068,7 @@
     "name": "Wired Headphone ",
     "slug": "headphones",
     "parent_id": "197",
-    "prod_count": 250
+    "prod_count": 251
   },
   {
     "id": "568",

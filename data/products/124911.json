@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124911",
+    "sku": "PD85CUSTTZ",
+    "name": "Awei 22.5W Portable Fast Charger Set (PD85C-US)",
+    "slug": "awei-22-5w-portable-fast-charger-set-pd85c-us",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/p/d/pd85c-13-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 760.0,
+    "special_price": 689.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 760.0,
+      "special_price": 689.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:20:44"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124922",
+    "sku": "T220TTZ",
+    "name": "Awei ANC AI Wireless Earbuds (T220)",
+    "slug": "awei-anc-ai-wireless-earbuds-t220",
+    "category_id": "2057",
+    "category_name": "True Wireless Earbuds",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/2/t220-13-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1710.0,
+    "special_price": 1549.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1710.0,
+      "special_price": 1549.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:17:36"
+    }
+  ]
+}

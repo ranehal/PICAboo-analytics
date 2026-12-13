@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124909",
+    "sku": "BDBAD2529WEC",
+    "name": "ADDIESDIVE Dark Blue Dial with Dark Blue Strap Men's Watch (AD2529)",
+    "slug": "addiesdive-dark-blue-dial-with-dark-blue-strap-men-s-watch-ad2529",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/d/ad2529-blue-13-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 11699.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 11699.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:21:34"
+    }
+  ]
+}

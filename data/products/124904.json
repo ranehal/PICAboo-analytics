@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124904",
+    "sku": "CL229CTTZ",
+    "name": "Awei 100W Type-C to Type-C Fast Charging Data Cable (CL-229C)",
+    "slug": "awei-100w-type-c-to-type-c-fast-charging-data-cable-cl-229c",
+    "category_id": "205",
+    "category_name": "Data Cable",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/2/229c-13-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 390.0,
+    "special_price": 349.0,
+    "discount": 11.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 390.0,
+      "special_price": 349.0,
+      "discount": 11.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:19:11"
+    }
+  ]
+}

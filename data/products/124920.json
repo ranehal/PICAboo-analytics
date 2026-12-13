@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124920",
+    "sku": "PD91USTTZ",
+    "name": "Awei 30W GaN Mini Adapter (PD91-US)",
+    "slug": "awei-30w-gan-mini-adapter-pd91-us",
+    "category_id": "201",
+    "category_name": "Charger & Adapter",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/p/d/pd91-13-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1080.0,
+    "special_price": 979.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1080.0,
+      "special_price": 979.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 23:19:07"
+    }
+  ]
+}
