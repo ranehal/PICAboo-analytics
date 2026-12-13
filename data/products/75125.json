@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/c/9/c9052blk-28-6-26.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 1645.0,
-    "special_price": 1298.0,
-    "discount": 21.0,
+    "price": 1590.0,
+    "special_price": 1350.0,
+    "discount": 15.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -701,6 +701,13 @@
       "discount": 21.0,
       "stock_available": 1,
       "scraped_at": "2026-12-11 23:31:24"
+    },
+    {
+      "price": 1590.0,
+      "special_price": 1350.0,
+      "discount": 15.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 08:10:08"
     }
   ]
 }

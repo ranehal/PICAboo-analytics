@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124897",
+    "sku": "CL182MTTZ",
+    "name": "Awei Micro USB Cable (CL-182M)",
+    "slug": "awei-micro-usb-cable-cl-182m",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/1/8/182m-13-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 130.0,
+    "special_price": 119.0,
+    "discount": 8.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 130.0,
+      "special_price": 119.0,
+      "discount": 8.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-13 08:07:44"
+    }
+  ]
+}
