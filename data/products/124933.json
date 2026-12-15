@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124933",
+    "sku": "2200WKRP",
+    "name": "LifeUp 2200W Infrared Cooker (Galaxy)",
+    "slug": "lifeup-2200w-infrared-cooker-galaxy",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/2/2200w-15-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4500.0,
+    "special_price": 3407.0,
+    "discount": 24.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4500.0,
+      "special_price": 3407.0,
+      "discount": 24.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-15 16:25:46"
+    }
+  ]
+}
