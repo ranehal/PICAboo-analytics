@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/y/3/y370-15.7.24..jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 3300.0,
+    "special_price": 3199.0,
+    "discount": 3.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   "history": [
     {
@@ -414,6 +414,13 @@
       "discount": 0.0,
       "stock_available": 0,
       "scraped_at": "2026-12-13 08:06:52"
+    },
+    {
+      "price": 3300.0,
+      "special_price": 3199.0,
+      "discount": 3.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-15 02:36:02"
     }
   ]
 }

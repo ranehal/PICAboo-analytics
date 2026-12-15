@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/m/t/mt-32dbl-21.8.24..jpg",
     "unit": "L",
     "unit_value": 32.0,
-    "price": 11000.0,
-    "special_price": 8890.0,
+    "price": 14000.0,
+    "special_price": 11330.0,
     "discount": 19.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -750,6 +750,13 @@
       "discount": 19.0,
       "stock_available": 1,
       "scraped_at": "2026-12-13 08:04:25"
+    },
+    {
+      "price": 14000.0,
+      "special_price": 11330.0,
+      "discount": 19.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-15 02:33:51"
     }
   ]
 }
