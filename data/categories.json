@@ -25,7 +25,7 @@
     "name": "Air Fryer",
     "slug": "air-fryer",
     "parent_id": "7",
-    "prod_count": 80
+    "prod_count": 85
   },
   {
     "id": "452",
@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 413
+    "prod_count": 414
   },
   {
     "id": "167",
@@ -298,7 +298,7 @@
     "name": "Grinder & Blender",
     "slug": "blender",
     "parent_id": "7",
-    "prod_count": 210
+    "prod_count": 212
   },
   {
     "id": "59",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 449
+    "prod_count": 450
   },
   {
     "id": "1765",
@@ -879,7 +879,7 @@
     "name": "Smartphones ",
     "slug": "smartphone",
     "parent_id": "",
-    "prod_count": 106
+    "prod_count": 107
   },
   {
     "id": "3475",

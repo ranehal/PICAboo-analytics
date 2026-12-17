@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124950",
+    "sku": "CSHTFBCLC",
+    "name": "CliniFit Smart Health Tracker Fitness Band",
+    "slug": "clinifit-smart-health-tracker-fitness-band",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/l/clinifit-band-17-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6500.0,
+    "special_price": 6300.0,
+    "discount": 3.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6500.0,
+      "special_price": 6300.0,
+      "discount": 3.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-17 23:36:03"
+    }
+  ]
+}

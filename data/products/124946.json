@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124946",
+    "sku": "JPOGO2PSIOT",
+    "name": "JBL PartyBox On-the-Go 2 Plus Speakers",
+    "slug": "jbl-partybox-on-the-go-2-plus-speakers",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/j/b/jbl-plus-17-12-26-3.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 51990.0,
+    "special_price": 48490.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 51990.0,
+      "special_price": 48490.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-17 23:37:49"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124953",
+    "sku": "1250WKRP",
+    "name": "LifeUp Phantom Mixer Grinder (1250W)",
+    "slug": "life-up-phantom-mixer-grinder-1250w",
+    "category_id": "69",
+    "category_name": "Grinder & Blender",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/1/2/1250w-17-12-2026-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6800.0,
+    "special_price": 4950.0,
+    "discount": 27.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6800.0,
+      "special_price": 4950.0,
+      "discount": 27.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-17 23:34:17"
+    }
+  ]
+}
