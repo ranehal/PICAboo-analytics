@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124939",
+    "sku": "J278ACI",
+    "name": "ACI Smart 2200W Infrared Cooker \u2013 Woody (J278)",
+    "slug": "aci-smart-2200w-infrared-cooker-woody-j278",
+    "category_id": "74",
+    "category_name": "Induction Cooker",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/j/2/j278-17-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6990.0,
+    "special_price": 5360.0,
+    "discount": 23.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6990.0,
+      "special_price": 5360.0,
+      "discount": 23.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-17 08:45:09"
+    }
+  ]
+}

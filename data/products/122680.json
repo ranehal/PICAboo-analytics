@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/s/r/srs-ult30-7-9-26-1_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 35900.0,
-    "special_price": 24699.0,
-    "discount": 31.0,
+    "price": 41900.0,
+    "special_price": 24199.0,
+    "discount": 42.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -589,6 +589,13 @@
       "discount": 31.0,
       "stock_available": 1,
       "scraped_at": "2026-12-15 02:36:24"
+    },
+    {
+      "price": 41900.0,
+      "special_price": 24199.0,
+      "discount": 42.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-17 08:47:38"
     }
   ]
 }
