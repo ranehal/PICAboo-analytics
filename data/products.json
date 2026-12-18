@@ -682,10 +682,10 @@
     "unit": "L",
     "unit_value": 175.0,
     "price": 37624.0,
-    "special_price": 20990.0,
-    "discount": 44.0,
+    "special_price": 21990.0,
+    "discount": 42.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "124865",
@@ -1226,10 +1226,10 @@
     "unit": null,
     "unit_value": null,
     "price": 24420.0,
-    "special_price": 19616.0,
-    "discount": 20.0,
+    "special_price": 19822.0,
+    "discount": 19.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "124861",
@@ -1242,10 +1242,10 @@
     "unit": null,
     "unit_value": null,
     "price": 39600.0,
-    "special_price": 31722.0,
-    "discount": 20.0,
+    "special_price": 32056.0,
+    "discount": 19.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "124852",
@@ -1482,10 +1482,10 @@
     "unit": null,
     "unit_value": null,
     "price": 9500.0,
-    "special_price": 8143.0,
-    "discount": 14.0,
+    "special_price": 8226.0,
+    "discount": 13.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "124826",
@@ -3530,10 +3530,10 @@
     "unit": null,
     "unit_value": null,
     "price": 13499.0,
-    "special_price": 13459.0,
+    "special_price": 0.0,
     "discount": 0.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "5331",
@@ -3914,10 +3914,10 @@
     "unit": "L",
     "unit_value": 30.0,
     "price": 8690.0,
-    "special_price": 6490.0,
-    "discount": 25.0,
+    "special_price": 6390.0,
+    "discount": 26.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   {
     "id": "124655",
@@ -5690,8 +5690,8 @@
     "unit": null,
     "unit_value": null,
     "price": 15599.0,
-    "special_price": 15459.0,
-    "discount": 1.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -8314,7 +8314,7 @@
     "unit": null,
     "unit_value": null,
     "price": 204900.0,
-    "special_price": 144990.0,
+    "special_price": 145990.0,
     "discount": 29.0,
     "stock_available": 1,
     "is_atl": 0
@@ -15562,10 +15562,10 @@
     "unit": null,
     "unit_value": null,
     "price": 13500.0,
-    "special_price": 11511.0,
-    "discount": 15.0,
+    "special_price": 11630.0,
+    "discount": 14.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "123692",
@@ -15994,8 +15994,8 @@
     "unit": null,
     "unit_value": null,
     "price": 17999.0,
-    "special_price": 17759.0,
-    "discount": 1.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -19034,7 +19034,7 @@
     "unit": "g",
     "unit_value": 80.0,
     "price": 109900.0,
-    "special_price": 86900.0,
+    "special_price": 86990.0,
     "discount": 21.0,
     "stock_available": 1,
     "is_atl": 0
@@ -24746,8 +24746,8 @@
     "unit": "L",
     "unit_value": 238.0,
     "price": 42900.0,
-    "special_price": 27990.0,
-    "discount": 35.0,
+    "special_price": 28390.0,
+    "discount": 34.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -28682,7 +28682,7 @@
     "unit": null,
     "unit_value": null,
     "price": 73900.0,
-    "special_price": 51490.0,
+    "special_price": 51990.0,
     "discount": 30.0,
     "stock_available": 1,
     "is_atl": 0
@@ -30569,11 +30569,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/y/e/yes-power-link-pro--1-9-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 12500.0,
+    "special_price": 11667.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "122548",
@@ -83034,10 +83034,10 @@
     "unit": null,
     "unit_value": null,
     "price": 20900.0,
-    "special_price": 16985.0,
-    "discount": 19.0,
+    "special_price": 17162.0,
+    "discount": 18.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "95618",
@@ -107465,11 +107465,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/f/l/flh-f88-max-12-7-25-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 3499.0,
-    "special_price": 3050.0,
-    "discount": 13.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "114342",
@@ -165450,8 +165450,8 @@
     "unit": "kg",
     "unit_value": 9.0,
     "price": 68900.0,
-    "special_price": 59990.0,
-    "discount": 13.0,
+    "special_price": 60990.0,
+    "discount": 11.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -182602,8 +182602,8 @@
     "unit": null,
     "unit_value": null,
     "price": 16500.0,
-    "special_price": 11390.0,
-    "discount": 31.0,
+    "special_price": 10990.0,
+    "discount": 33.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -184314,10 +184314,10 @@
     "unit": null,
     "unit_value": null,
     "price": 65000.0,
-    "special_price": 40143.0,
+    "special_price": 40566.0,
     "discount": 38.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "118472",
@@ -185962,10 +185962,10 @@
     "unit": null,
     "unit_value": null,
     "price": 24000.0,
-    "special_price": 14774.0,
+    "special_price": 14928.0,
     "discount": 38.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "111492",
@@ -188650,10 +188650,10 @@
     "unit": null,
     "unit_value": null,
     "price": 22500.0,
-    "special_price": 15406.0,
-    "discount": 32.0,
+    "special_price": 15566.0,
+    "discount": 31.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "86567",
@@ -195369,11 +195369,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/v/1/v103921.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 2990.0,
+    "special_price": 2510.0,
+    "discount": 16.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "91645",
@@ -198330,7 +198330,7 @@
     "unit": null,
     "unit_value": null,
     "price": 16500.0,
-    "special_price": 10669.0,
+    "special_price": 10779.0,
     "discount": 35.0,
     "stock_available": 1,
     "is_atl": 0
@@ -198346,8 +198346,8 @@
     "unit": "L",
     "unit_value": 10.0,
     "price": 33000.0,
-    "special_price": 31157.0,
-    "discount": 6.0,
+    "special_price": 31486.0,
+    "discount": 5.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -198410,8 +198410,8 @@
     "unit": "L",
     "unit_value": 9.0,
     "price": 36000.0,
-    "special_price": 34237.0,
-    "discount": 5.0,
+    "special_price": 34598.0,
+    "discount": 4.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -198505,9 +198505,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/2/4/24l-6-7-26.jpg",
     "unit": "L",
     "unit_value": 24.0,
-    "price": 4900.0,
-    "special_price": 4190.0,
-    "discount": 14.0,
+    "price": 5500.0,
+    "special_price": 3960.0,
+    "discount": 28.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -202234,8 +202234,8 @@
     "unit": "L",
     "unit_value": 27.0,
     "price": 29900.0,
-    "special_price": 26458.0,
-    "discount": 12.0,
+    "special_price": 26737.0,
+    "discount": 11.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -202410,10 +202410,10 @@
     "unit": "L",
     "unit_value": 30.0,
     "price": 21990.0,
-    "special_price": 17155.0,
-    "discount": 22.0,
+    "special_price": 17335.0,
+    "discount": 21.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "91420",
@@ -204010,8 +204010,8 @@
     "unit": "L",
     "unit_value": 600.0,
     "price": 145900.0,
-    "special_price": 128900.0,
-    "discount": 12.0,
+    "special_price": 125990.0,
+    "discount": 14.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -204586,10 +204586,10 @@
     "unit": "L",
     "unit_value": 35.0,
     "price": 61990.0,
-    "special_price": 40143.0,
+    "special_price": 40566.0,
     "discount": 35.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "110162",
@@ -207738,8 +207738,8 @@
     "unit": "L",
     "unit_value": 30.0,
     "price": 12500.0,
-    "special_price": 10190.0,
-    "discount": 18.0,
+    "special_price": 9190.0,
+    "discount": 26.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -214042,8 +214042,8 @@
     "unit": "kg",
     "unit_value": 8.0,
     "price": 29900.0,
-    "special_price": 22990.0,
-    "discount": 23.0,
+    "special_price": 22490.0,
+    "discount": 25.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -214234,10 +214234,10 @@
     "unit": "L",
     "unit_value": 230.0,
     "price": 45490.0,
-    "special_price": 40990.0,
-    "discount": 10.0,
+    "special_price": 41990.0,
+    "discount": 8.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "112092",
@@ -214377,11 +214377,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/w/b/wbl-6tcg30-10-11-25-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "price": 3200.0,
+    "special_price": 1750.0,
+    "discount": 45.0,
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "113941",
@@ -215097,11 +215097,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/h/e/heat-mate-px-12-28-25-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 3000.0,
-    "special_price": 2490.0,
-    "discount": 17.0,
+    "price": 3390.0,
+    "special_price": 2832.0,
+    "discount": 16.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "114966",
@@ -216026,8 +216026,8 @@
     "unit": "g",
     "unit_value": 80.0,
     "price": 57900.0,
-    "special_price": 44900.0,
-    "discount": 22.0,
+    "special_price": 43510.0,
+    "discount": 25.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -216810,10 +216810,10 @@
     "unit": null,
     "unit_value": null,
     "price": 84999.0,
-    "special_price": 70990.0,
-    "discount": 16.0,
+    "special_price": 71990.0,
+    "discount": 15.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   {
     "id": "116252",
@@ -217034,7 +217034,7 @@
     "unit": null,
     "unit_value": null,
     "price": 103999.0,
-    "special_price": 85390.0,
+    "special_price": 84990.0,
     "discount": 18.0,
     "stock_available": 1,
     "is_atl": 0
@@ -217402,8 +217402,8 @@
     "unit": null,
     "unit_value": null,
     "price": 3890.0,
-    "special_price": 3390.0,
-    "discount": 13.0,
+    "special_price": 3090.0,
+    "discount": 21.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -218170,8 +218170,8 @@
     "unit": null,
     "unit_value": null,
     "price": 57900.0,
-    "special_price": 44990.0,
-    "discount": 22.0,
+    "special_price": 45990.0,
+    "discount": 21.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -218186,8 +218186,8 @@
     "unit": null,
     "unit_value": null,
     "price": 87900.0,
-    "special_price": 68990.0,
-    "discount": 22.0,
+    "special_price": 69990.0,
+    "discount": 20.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -218489,11 +218489,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/o/p/oppo-a6-8gb-19-8-26-1_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 32999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "114674",
@@ -218826,8 +218826,8 @@
     "unit": null,
     "unit_value": null,
     "price": 19999.0,
-    "special_price": 19389.0,
-    "discount": 3.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -218921,11 +218921,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/s/a/samsung-galaxy-a07-4gb-19-8-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 22299.0,
-    "special_price": 21499.0,
-    "discount": 4.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "113107",
@@ -219273,7 +219273,7 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/n/o/nokia-105-ds-2022-31-12-24_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 2350.0,
+    "price": 2400.0,
     "special_price": 0.0,
     "discount": 0.0,
     "stock_available": 1,
@@ -219354,8 +219354,8 @@
     "unit": null,
     "unit_value": null,
     "price": 14999.0,
-    "special_price": 13859.0,
-    "discount": 8.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -219529,11 +219529,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/h/o/honor-600-pro-19-8-26-1.jpg",
     "unit": "g",
     "unit_value": 5.0,
-    "price": 0.0,
+    "price": 99999.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 0,
-    "is_atl": 1
+    "stock_available": 1,
+    "is_atl": 0
   },
   {
     "id": "120246",
@@ -219769,11 +219769,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/a/2/a200-plus-3-15-26-1_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 15490.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "120357",
@@ -220010,8 +220010,8 @@
     "unit": null,
     "unit_value": null,
     "price": 20999.0,
-    "special_price": 18839.0,
-    "discount": 10.0,
+    "special_price": 19999.0,
+    "discount": 5.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -220698,8 +220698,8 @@
     "unit": null,
     "unit_value": null,
     "price": 23999.0,
-    "special_price": 21559.0,
-    "discount": 10.0,
+    "special_price": 22999.0,
+    "discount": 4.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -220778,8 +220778,8 @@
     "unit": null,
     "unit_value": null,
     "price": 17999.0,
-    "special_price": 16709.0,
-    "discount": 7.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -220905,11 +220905,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/r/e/redmi-17-6-128-8-6-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 26999.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
-    "is_atl": 0
+    "stock_available": 0,
+    "is_atl": 1
   },
   {
     "id": "110618",
@@ -222810,8 +222810,8 @@
     "unit": null,
     "unit_value": null,
     "price": 66990.0,
-    "special_price": 47990.0,
-    "discount": 28.0,
+    "special_price": 48990.0,
+    "discount": 27.0,
     "stock_available": 1,
     "is_atl": 0
   },
