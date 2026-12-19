@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124960",
+    "sku": "MCA4410TTZ",
+    "name": "Mcdodo 60W Type-C to Type-C 1m Cable (CA-4410)",
+    "slug": "mcdodo-60w-type-c-to-type-c-1m-cable-ca-4410",
+    "category_id": "205",
+    "category_name": "Data Cable",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/a/ca-4410-19-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 490.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 490.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:47:52"
+    }
+  ]
+}

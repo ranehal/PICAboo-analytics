@@ -9,11 +9,11 @@
     "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/g/tgt11236-15-10-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 15250.0,
-    "special_price": 13540.0,
-    "discount": 11.0,
+    "price": 15500.0,
+    "special_price": 13620.0,
+    "discount": 12.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -372,6 +372,13 @@
       "discount": 11.0,
       "stock_available": 1,
       "scraped_at": "2026-12-18 22:20:03"
+    },
+    {
+      "price": 15500.0,
+      "special_price": 13620.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:44:43"
     }
   ]
 }

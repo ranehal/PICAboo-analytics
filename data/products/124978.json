@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124978",
+    "sku": "AWDS2TTZ",
+    "name": "Awei Professional Hair Dryer (DS-2)",
+    "slug": "awei-professional-hair-dryer-ds-2",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/d/s/ds-19-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4500.0,
+    "special_price": 4299.0,
+    "discount": 4.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4500.0,
+      "special_price": 4299.0,
+      "discount": 4.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:50:20"
+    }
+  ]
+}

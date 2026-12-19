@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124967",
+    "sku": "AH15SWTTZ",
+    "name": "Awei H15 Smart Watch",
+    "slug": "awei-h15-smart-watch",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-h15--19-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2520.0,
+    "special_price": 2289.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2520.0,
+      "special_price": 2289.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:47:21"
+    }
+  ]
+}

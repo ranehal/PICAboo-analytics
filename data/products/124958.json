@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124958",
+    "sku": "AY200PTTZ",
+    "name": "Awei 20W Portable Bluetooth Speaker (Y200 Pro)",
+    "slug": "awei-20w-portable-bluetooth-speaker-y200-pro",
+    "category_id": "211",
+    "category_name": "Speaker",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-y200-pro--19-12-62-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2990.0,
+    "special_price": 2849.0,
+    "discount": 5.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2990.0,
+      "special_price": 2849.0,
+      "discount": 5.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:46:57"
+    }
+  ]
+}

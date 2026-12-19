@@ -158,7 +158,7 @@
     "name": "Data Cable",
     "slug": "data-cable",
     "parent_id": "197",
-    "prod_count": 504
+    "prod_count": 513
   },
   {
     "id": "122",
@@ -438,7 +438,7 @@
     "name": "Induction Cooker",
     "slug": "induction-cooker",
     "parent_id": "7",
-    "prod_count": 70
+    "prod_count": 75
   },
   {
     "id": "441",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 620
+    "prod_count": 621
   },
   {
     "id": "3915",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 276
+    "prod_count": 278
   },
   {
     "id": "47",
@@ -690,7 +690,7 @@
     "name": "Power Bank",
     "slug": "power-bank",
     "parent_id": "197",
-    "prod_count": 366
+    "prod_count": 371
   },
   {
     "id": "3135",
@@ -767,7 +767,7 @@
     "name": "Samsung",
     "slug": "samsung",
     "parent_id": "171",
-    "prod_count": 18
+    "prod_count": 20
   },
   {
     "id": "3471",
@@ -851,7 +851,7 @@
     "name": "Smart Gadget",
     "slug": "smart-gadgets",
     "parent_id": "197",
-    "prod_count": 177
+    "prod_count": 178
   },
   {
     "id": "3842",
@@ -907,7 +907,7 @@
     "name": "Speaker",
     "slug": "bluetooth-speaker",
     "parent_id": "197",
-    "prod_count": 261
+    "prod_count": 264
   },
   {
     "id": "4046",
@@ -977,7 +977,7 @@
     "name": "True Wireless Earbuds",
     "slug": "true-wireless-earbud",
     "parent_id": "197",
-    "prod_count": 544
+    "prod_count": 549
   },
   {
     "id": "460",

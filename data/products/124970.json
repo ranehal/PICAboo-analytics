@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124970",
+    "sku": "AS22PBTTZ",
+    "name": "Awei S22 20000mAh Power Bank with Built-in Cable",
+    "slug": "awei-s22-20000mah-power-bank-with-built-in-cable",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-s22-19-12-26-1_1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2790.0,
+    "special_price": 2699.0,
+    "discount": 3.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2790.0,
+      "special_price": 2699.0,
+      "discount": 3.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:47:49"
+    }
+  ]
+}

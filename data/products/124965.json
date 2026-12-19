@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124965",
+    "sku": "AWT99TTZ",
+    "name": "Awei -35dB ANC TWS Earbuds (T99)",
+    "slug": "awei-35db-anc-tws-earbuds-t99",
+    "category_id": "2057",
+    "category_name": "True Wireless Earbuds",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/9/t99-19-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1160.0,
+    "special_price": 1049.0,
+    "discount": 10.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1160.0,
+      "special_price": 1049.0,
+      "discount": 10.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:46:48"
+    }
+  ]
+}

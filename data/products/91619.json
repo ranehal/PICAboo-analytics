@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "91619",
+    "sku": "SMGXS23U",
+    "name": "Samsung Galaxy S23 Ultra 5G 12GB/512GB",
+    "slug": "samsung-galaxy-s23-ultra",
+    "category_id": "172",
+    "category_name": "Samsung",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/g/a/galaxy-s23-ultra-12gb-19-12-26.jpg",
+    "unit": "g",
+    "unit_value": 5.0,
+    "price": 245999.0,
+    "special_price": 179999.0,
+    "discount": 27.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 245999.0,
+      "special_price": 179999.0,
+      "discount": 27.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:43:01"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124964",
+    "sku": "MCA6570TTZ",
+    "name": "Mcdodo 36W Type-C to Lightning 1.2m Data Cable (CA-6570)",
+    "slug": "mcdodo-36w-type-c-to-lightning-1-2m-data-cable-ca-6570",
+    "category_id": "205",
+    "category_name": "Data Cable",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/a/ca-6570-19-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 790.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 790.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:48:38"
+    }
+  ]
+}

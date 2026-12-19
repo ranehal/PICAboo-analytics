@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124979",
+    "sku": "AWMK3TTZ",
+    "name": "Awei Magnetic Lavalier Dual Wireless Microphone (MK3)",
+    "slug": "awei-magnetic-lavalier-dual-wireless-microphone-mk3",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/k/mk3-19-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1750.0,
+    "special_price": 1649.0,
+    "discount": 6.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1750.0,
+      "special_price": 1649.0,
+      "discount": 6.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-19 20:55:48"
+    }
+  ]
+}
