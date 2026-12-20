@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125034",
+    "sku": "MWH2050TTZ",
+    "name": "Mcdodo Napa 2-in-1 Magnetic Card Holder (WH-2050)",
+    "slug": "mcdodo-napa-2-in-1-magnetic-card-holder-wh-2050",
+    "category_id": "202",
+    "category_name": "Others ",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/w/h/wh-2050-20-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2450.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2450.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:53:48"
+    }
+  ]
+}

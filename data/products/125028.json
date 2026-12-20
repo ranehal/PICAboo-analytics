@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125028",
+    "sku": "1823SM02RYW",
+    "name": "Titan Blue Dial Trendsetters Men's Watch (1823SM02)",
+    "slug": "titan-blue-dial-trendsetters-men-s-watch-1823sm02",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/1/8/1823sm02-20-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7600.0,
+    "special_price": 6910.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7600.0,
+      "special_price": 6910.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:57:00"
+    }
+  ]
+}

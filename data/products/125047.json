@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125047",
+    "sku": "MCH6481TTZ",
+    "name": "Mcdodo 30W GaN US Plug Fast Charging Adapter (CH-6481)",
+    "slug": "mcdodo-30w-gan-us-plug-fast-charging-adapter-ch-6481",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/h/ch-6481-20-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 950.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 950.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:51:55"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124992",
+    "sku": "APA162PBTTZ",
+    "name": "Awei PA-162 20000mAh Dual USB Power Bank",
+    "slug": "awei-pa-162-20000mah-dual-usb-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-pa-162-20-12-26-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1710.0,
+    "special_price": 1549.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1710.0,
+      "special_price": 1549.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:52:58"
+    }
+  ]
+}

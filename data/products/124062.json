@@ -274,6 +274,13 @@
       "discount": 10.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:51:38"
+    },
+    {
+      "price": 7740.0,
+      "special_price": 6966.0,
+      "discount": 10.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:56:45"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124995",
+    "sku": "APA161PBTTZ",
+    "name": "Awei PA-161 10000mAh Dual USB Power Bank",
+    "slug": "awei-pa-161-10000mah-dual-usb-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-pa-161-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1100.0,
+    "special_price": 999.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1100.0,
+      "special_price": 999.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:53:22"
+    }
+  ]
+}

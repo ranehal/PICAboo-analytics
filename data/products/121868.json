@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/b/l/blender-8-3-26-3-.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 7283.0,
-    "special_price": 6290.0,
-    "discount": 14.0,
+    "price": 7475.0,
+    "special_price": 6982.0,
+    "discount": 7.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -785,6 +785,13 @@
       "discount": 14.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:43:43"
+    },
+    {
+      "price": 7475.0,
+      "special_price": 6982.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:49:47"
     }
   ]
 }

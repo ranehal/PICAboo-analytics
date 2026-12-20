@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125044",
+    "sku": "NU8141SM04RYW",
+    "name": "Sonata Quartz Silver Dial Women\u2019s Watch (NU8141SM04)",
+    "slug": "sonata-quartz-silver-dial-women-s-watch-nu8141sm04",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu8141sm04-20-12-26_1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3326.0,
+    "special_price": 3020.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3326.0,
+      "special_price": 3020.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:56:52"
+    }
+  ]
+}

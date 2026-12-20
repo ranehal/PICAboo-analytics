@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124987",
+    "sku": "MCA9900TTZ",
+    "name": "Mcdodo 240W Magnetic Type-C to Type-C 1m Cable (CA-9900)",
+    "slug": "mcdodo-240w-magnetic-type-c-to-type-c-1m-cable-ca-9900",
+    "category_id": "205",
+    "category_name": "Data Cable",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/a/ca-9900-20-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 950.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 950.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:53:25"
+    }
+  ]
+}

@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/c/m/cm-2-8-26-1-_1.jpg",
     "unit": "L",
     "unit_value": 1.25,
-    "price": 3736.0,
-    "special_price": 3290.0,
-    "discount": 12.0,
+    "price": 3775.0,
+    "special_price": 3526.0,
+    "discount": 7.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -785,6 +785,13 @@
       "discount": 12.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:44:15"
+    },
+    {
+      "price": 3775.0,
+      "special_price": 3526.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:50:14"
     }
   ]
 }

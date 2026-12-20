@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125032",
+    "sku": "OOHM262BIHW",
+    "name": "Ocean 150W Hand Mixer (OHM262B)",
+    "slug": "ocean-150w-hand-mixer-ohm262b",
+    "category_id": "69",
+    "category_name": "Grinder & Blender",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/h/ohm262b-20-12-62-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2175.0,
+    "special_price": 2032.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2175.0,
+      "special_price": 2032.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:50:04"
+    }
+  ]
+}

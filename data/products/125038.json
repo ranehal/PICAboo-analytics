@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125038",
+    "sku": "NU77105SL22WRYW",
+    "name": "Sonata Aspire Quartz White Dial Men\u2019s Watch (NU77105SL22W)",
+    "slug": "sonata-aspire-quartz-white-dial-men-s-watch-nu77105sl22w",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu77105sl22w--20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3171.0,
+    "special_price": 2880.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3171.0,
+      "special_price": 2880.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:57:02"
+    }
+  ]
+}

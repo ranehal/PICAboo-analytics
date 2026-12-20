@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125018",
+    "sku": "NU8925YL02WRYW",
+    "name": "Sonata Champagne Dial Analog Women\u2019s Watch (NU8925YL02W)",
+    "slug": "sonata-champagne-dial-analog-women-s-watch-nu8925yl02w",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu8925yl02w-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1663.0,
+    "special_price": 1510.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1663.0,
+      "special_price": 1510.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:56:52"
+    }
+  ]
+}

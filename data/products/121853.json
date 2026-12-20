@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/m/c/mc-3-8-26-.jpg",
     "unit": "L",
     "unit_value": 1.6,
-    "price": 5348.0,
-    "special_price": 4590.0,
-    "discount": 14.0,
+    "price": 3975.0,
+    "special_price": 3713.0,
+    "discount": 7.0,
     "stock_available": 1,
     "is_atl": 1
   },
@@ -785,6 +785,13 @@
       "discount": 14.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:43:59"
+    },
+    {
+      "price": 3975.0,
+      "special_price": 3713.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:50:03"
     }
   ]
 }

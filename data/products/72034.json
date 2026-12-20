@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/o/m/omg3250r.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 11331.0,
-    "special_price": 9790.0,
-    "discount": 14.0,
+    "price": 11440.0,
+    "special_price": 10686.0,
+    "discount": 7.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -645,6 +645,13 @@
       "discount": 14.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:43:36"
+    },
+    {
+      "price": 11440.0,
+      "special_price": 10686.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:49:41"
     }
   ]
 }

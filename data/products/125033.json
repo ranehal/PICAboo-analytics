@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125033",
+    "sku": "NU8181YM01RYW",
+    "name": "Sonata Classic Gold Maroon Dial Women\u2019s Watch (NU8181YM01)",
+    "slug": "sonata-classic-gold-maroon-dial-women-s-watch-nu8181ym01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu8181ym01-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2910.0,
+    "special_price": 2640.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2910.0,
+      "special_price": 2640.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:56:52"
+    }
+  ]
+}

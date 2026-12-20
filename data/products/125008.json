@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125008",
+    "sku": "OOHM265WIHW",
+    "name": "Ocean 250W Hand Mixer (OHM265W)",
+    "slug": "ocean-250w-hand-mixer-ohm265w",
+    "category_id": "69",
+    "category_name": "Grinder & Blender",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/h/ohm265w-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2645.0,
+    "special_price": 2471.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2645.0,
+      "special_price": 2471.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:50:04"
+    }
+  ]
+}

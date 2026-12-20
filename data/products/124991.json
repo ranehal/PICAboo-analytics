@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124991",
+    "sku": "APA165PBTTZ",
+    "name": "Awei PA-165 22.5W 10000mAh Fast Charging Power Bank",
+    "slug": "awei-pa-165-22-5w-10000mah-fast-charging-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-pa-165-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1430.0,
+    "special_price": 1299.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1430.0,
+      "special_price": 1299.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:52:58"
+    }
+  ]
+}

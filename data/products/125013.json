@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125013",
+    "sku": "OOHM264GIHW",
+    "name": "Ocean 200W Hand Mixer (OHM264G)",
+    "slug": "ocean-200w-hand-mixer-ohm264g",
+    "category_id": "69",
+    "category_name": "Grinder & Blender",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/h/ohm264g-20-12-26-1.jpg",
+    "unit": "g",
+    "unit_value": 264.0,
+    "price": 2475.0,
+    "special_price": 2312.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2475.0,
+      "special_price": 2312.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:50:04"
+    }
+  ]
+}

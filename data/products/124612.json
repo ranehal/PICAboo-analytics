@@ -9,10 +9,10 @@
     "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/r/crossky-c50-29-11-26-8.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 3899.0,
+    "price": 0.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 1,
+    "stock_available": 0,
     "is_atl": 1
   },
   "history": [
@@ -113,6 +113,13 @@
       "discount": 0.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:46:05"
+    },
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-12-20 20:51:56"
     }
   ]
 }

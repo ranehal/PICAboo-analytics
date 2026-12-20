@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125019",
+    "sku": "SGTS10P12GB256GBLTE",
+    "name": "Samsung Galaxy Tab S10 Plus 12GB/256GB (LTE)",
+    "slug": "samsung-galaxy-tab-s10-plus-12gb-256gb-lte",
+    "category_id": "172",
+    "category_name": "Samsung",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/a/samsung-galaxy-tab-s10-plus-12gb-256gb-_lte_-12-20-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 193599.0,
+    "special_price": 160999.0,
+    "discount": 17.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 193599.0,
+      "special_price": 160999.0,
+      "discount": 17.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:49:13"
+    }
+  ]
+}

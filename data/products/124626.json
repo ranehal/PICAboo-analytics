@@ -9,10 +9,10 @@
     "product_img": "https://cdn.pickaboo.com/media/catalog/product/e/r/era-7-29-nov-2026-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 3550.0,
-    "special_price": 3400.0,
-    "discount": 4.0,
-    "stock_available": 1,
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
     "is_atl": 1
   },
   "history": [
@@ -113,6 +113,13 @@
       "discount": 4.0,
       "stock_available": 1,
       "scraped_at": "2026-12-19 20:46:42"
+    },
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-12-20 20:52:21"
     }
   ]
 }

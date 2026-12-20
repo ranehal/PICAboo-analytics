@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "124999",
+    "sku": "APA106PBTTZ",
+    "name": "Awei PA-106 5000mAh 22.5W Portable Power Bank",
+    "slug": "awei-pa-106-5000mah-22-5w-portable-power-bank",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/w/awei-pa-106-20-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3800.0,
+    "special_price": 3449.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3800.0,
+      "special_price": 3449.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:53:25"
+    }
+  ]
+}

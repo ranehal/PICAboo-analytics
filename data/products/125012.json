@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125012",
+    "sku": "MCH8273TTZ",
+    "name": "Mcdodo 65W GaN US Plug Fast Charging Adapter with Type-C Cable (CH-8273)",
+    "slug": "mcdodo-65w-gan-us-plug-fast-charging-adapter-with-type-c-cable-ch-8273",
+    "category_id": "201",
+    "category_name": "Charger & Adapter",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/h/ch-8273-20-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2350.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 2350.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-20 20:53:24"
+    }
+  ]
+}
