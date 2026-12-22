@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125097",
+    "sku": "NU77150SM03RYW",
+    "name": "Sonata Ascent Quartz White Dial Men\u2019s Watch (NU77150SM03)",
+    "slug": "sonata-ascent-quartz-white-dial-men-s-watch-nu77150sm03",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu77150sm03-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5404.0,
+    "special_price": 4910.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5404.0,
+      "special_price": 4910.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:36:42"
+    }
+  ]
+}

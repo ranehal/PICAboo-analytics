@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125113",
+    "sku": "NU1650YM03RYW",
+    "name": "Titan White Dial Stainless Steel Strap Men's Watch (NU1650YM03)",
+    "slug": "titan-white-dial-stainless-steel-strap-men-s-watch-nu1650ym03",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu1650ym03-22-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8817.0,
+    "special_price": 8010.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8817.0,
+      "special_price": 8010.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:36:01"
+    }
+  ]
+}

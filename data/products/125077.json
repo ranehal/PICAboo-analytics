@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125077",
+    "sku": "2649SM07RYW",
+    "name": "Titan Workwear Pink Dial Women's Watch (2649SM07)",
+    "slug": "titan-workwear-pink-dial-women-s-watch-2649sm07",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/6/2649sm07-21-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8350.0,
+    "special_price": 7590.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8350.0,
+      "special_price": 7590.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:10"
+    }
+  ]
+}

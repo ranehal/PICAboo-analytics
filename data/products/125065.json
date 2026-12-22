@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125065",
+    "sku": "NU1650YM04RYW",
+    "name": "Titan Day and Date Golden Dial Stainless Steel Men\u2019s Watch (NU1650YM04)",
+    "slug": "titan-day-and-date-golden-dial-stainless-steel-men-s-watch-nu1650ym04",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu1650ym04-21-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8350.0,
+    "special_price": 7590.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8350.0,
+      "special_price": 7590.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:13"
+    }
+  ]
+}

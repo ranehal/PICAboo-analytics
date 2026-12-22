@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "109230",
+    "sku": "NT2760QM02RYW",
+    "name": "Titan Karishma Brown Strap Watch for Women (2760QM02)",
+    "slug": "titan-karishma-brown-strap-watch-for-women-nt2760ym01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/7/2760qm02-22-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8800.0,
+    "special_price": 8000.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8800.0,
+      "special_price": 8000.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:36:35"
+    }
+  ]
+}

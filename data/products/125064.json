@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125064",
+    "sku": "NU2572BM01RYW",
+    "name": "Titan Analog with Date Women's Watch (NU2572BM01)",
+    "slug": "titan-analog-with-date-women-s-watch-nu2572bm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/5/2572bm01-21-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8150.0,
+    "special_price": 7410.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8150.0,
+      "special_price": 7410.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:10"
+    }
+  ]
+}

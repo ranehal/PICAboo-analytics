@@ -9,11 +9,11 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/w/a/walton-emi-logo-20.jpg",
     "unit": "L",
     "unit_value": 270.0,
-    "price": 55490.0,
-    "special_price": 47290.0,
+    "price": 56490.0,
+    "special_price": 47890.0,
     "discount": 15.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -386,6 +386,13 @@
       "discount": 15.0,
       "stock_available": 1,
       "scraped_at": "2026-10-10 19:20:38"
+    },
+    {
+      "price": 56490.0,
+      "special_price": 47890.0,
+      "discount": 15.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:31:14"
     }
   ]
 }

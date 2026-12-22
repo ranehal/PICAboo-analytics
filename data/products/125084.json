@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125084",
+    "sku": "NU77105KM01RYW",
+    "name": "Sonata Analog Black Dial Men\u2019s Watch (NU77105KM01)",
+    "slug": "sonata-analog-black-dial-men-s-watch-nu77105km01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu77105km01-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4157.0,
+    "special_price": 3780.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4157.0,
+      "special_price": 3780.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:13"
+    }
+  ]
+}

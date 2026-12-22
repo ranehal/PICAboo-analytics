@@ -25,7 +25,7 @@
     "name": "Air Fryer",
     "slug": "air-fryer",
     "parent_id": "7",
-    "prod_count": 85
+    "prod_count": 86
   },
   {
     "id": "452",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1027
+    "prod_count": 1030
   },
   {
     "id": "4312",
@@ -298,7 +298,7 @@
     "name": "Grinder & Blender",
     "slug": "blender",
     "parent_id": "7",
-    "prod_count": 223
+    "prod_count": 226
   },
   {
     "id": "59",
@@ -438,7 +438,7 @@
     "name": "Induction Cooker",
     "slug": "induction-cooker",
     "parent_id": "7",
-    "prod_count": 75
+    "prod_count": 77
   },
   {
     "id": "441",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 626
+    "prod_count": 634
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2157
+    "prod_count": 2176
   },
   {
     "id": "3480",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 450
+    "prod_count": 451
   },
   {
     "id": "1765",
@@ -1047,7 +1047,7 @@
     "name": "Water Purifiers & Filters",
     "slug": "water-filter",
     "parent_id": "7",
-    "prod_count": 133
+    "prod_count": 135
   },
   {
     "id": "57",
@@ -1075,7 +1075,7 @@
     "name": "Women's Watches",
     "slug": "womens-watch",
     "parent_id": "1837",
-    "prod_count": 467
+    "prod_count": 478
   },
   {
     "id": "239",

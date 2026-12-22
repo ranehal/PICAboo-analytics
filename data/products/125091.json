@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125091",
+    "sku": "OOICDT214PIHW",
+    "name": "Ocean 2000W Infrared Cooker (OICDT214P)",
+    "slug": "ocean-2000w-infrared-cooker-oicdt214p",
+    "category_id": "74",
+    "category_name": "Induction Cooker",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/i/oicdt214p-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5985.0,
+    "special_price": 5590.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5985.0,
+      "special_price": 5590.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:31:40"
+    }
+  ]
+}

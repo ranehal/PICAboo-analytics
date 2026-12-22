@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125109",
+    "sku": "CL9SWPCTY",
+    "name": "City Lumina 9 Stage (RO+UV+UF) Box Type Water Purifier",
+    "slug": "city-lumina-9-stage-ro-uv-uf-box-type-water-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/l/u/lumina-9-22-12-261.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 21000.0,
+    "special_price": 17070.0,
+    "discount": 19.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 21000.0,
+      "special_price": 17070.0,
+      "discount": 19.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:31:40"
+    }
+  ]
+}

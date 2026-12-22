@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125092",
+    "sku": "NU7133BM03RYW",
+    "name": "Sonata Quartz Silver Dial Men\u2019s Watch (NU7133BM03)",
+    "slug": "sonata-quartz-silver-dial-men-s-watch-nu7133bm03",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu7133bm03--22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4988.0,
+    "special_price": 4530.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4988.0,
+      "special_price": 4530.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:36:42"
+    }
+  ]
+}

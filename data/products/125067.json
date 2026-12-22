@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125067",
+    "sku": "AF600GLSCGFNI",
+    "name": "Miyako 1450W 6L Air Fryer (AF-600-GLS-CG)",
+    "slug": "miyako-1450w-6l-air-fryer-af-600-gls-cg",
+    "category_id": "2936",
+    "category_name": "Air Fryer",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/f/af-600-gls-cg-21-12-26-3_1.jpg",
+    "unit": "L",
+    "unit_value": 6.0,
+    "price": 10900.0,
+    "special_price": 6160.0,
+    "discount": 43.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10900.0,
+      "special_price": 6160.0,
+      "discount": 43.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:31:38"
+    }
+  ]
+}

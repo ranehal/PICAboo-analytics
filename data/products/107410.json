@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/6/3/6303wl01-23-1-25-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 6396.0,
-    "special_price": 5560.0,
-    "discount": 13.0,
+    "price": 5510.0,
+    "special_price": 0.0,
+    "discount": 0.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -687,6 +687,13 @@
       "discount": 13.0,
       "stock_available": 1,
       "scraped_at": "2026-12-20 20:57:00"
+    },
+    {
+      "price": 5510.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:17"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125057",
+    "sku": "NU1825YM07RYW",
+    "name": "Titan Karishma Radiance Green Dial Men's Watch (NU1825YM07)",
+    "slug": "titan-karishma-radiance-green-dial-men-s-watch-nu1825ym07",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu1825ym07-21-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 7800.0,
+    "special_price": 7090.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 7800.0,
+      "special_price": 7090.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:36:41"
+    }
+  ]
+}

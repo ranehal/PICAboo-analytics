@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125094",
+    "sku": "NU8063YM04RYW",
+    "name": "Sonata Quartz Champagne Dial Metal Strap Women\u2019s Watch (NU8063YM04)",
+    "slug": "sonata-quartz-champagne-dial-metal-strap-women-s-watch-nu8063ym04",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu8063ym04-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4988.0,
+    "special_price": 4530.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4988.0,
+      "special_price": 4530.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:10"
+    }
+  ]
+}

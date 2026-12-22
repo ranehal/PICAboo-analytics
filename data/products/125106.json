@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125106",
+    "sku": "NU2601YM02RYW",
+    "name": "Titan Champagne Dial Metal Strap Women's Watch (NU2601YM02)",
+    "slug": "titan-champagne-dial-metal-strap-women-s-watch-nu2601ym02",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2601ym02-22-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8800.0,
+    "special_price": 8000.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8800.0,
+      "special_price": 8000.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:37:10"
+    }
+  ]
+}

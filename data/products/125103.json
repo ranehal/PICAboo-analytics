@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125103",
+    "sku": "CGPWPCTY",
+    "name": "City Grand Plus (RO+UV) Box Type Water Purifier",
+    "slug": "city-grand-plus-ro-uv-box-type-water-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/c/i/city-grand-plus-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 19000.0,
+    "special_price": 13190.0,
+    "discount": 31.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 19000.0,
+      "special_price": 13190.0,
+      "discount": 31.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-22 07:31:40"
+    }
+  ]
+}
