@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125169",
+    "sku": "NNFH3SADR",
+    "name": "Noise NoiseFit Halo 3 BT Calling Smartwatch",
+    "slug": "noise-noisefit-halo-3-bt-calling-smartwatch",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/o/noise-noisefit-halo-3-23-12-261.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6900.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6900.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:36:53"
+    }
+  ]
+}

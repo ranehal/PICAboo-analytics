@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125136",
+    "sku": "ZB4PSWADR",
+    "name": "Zeblaze Btalk 4 Pro Smart Watch",
+    "slug": "zeblaze-btalk-4-pro-smart-watch",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/z/e/zeblaze-btalk-4-pro--22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3399.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3399.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:37:15"
+    }
+  ]
+}

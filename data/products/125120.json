@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125120",
+    "sku": "NU2593YM02RYW",
+    "name": "Titan Quartz White Dial Women\u2019s Watch (NU2593YM02)",
+    "slug": "titan-quartz-white-dial-women-s-watch-nu2593ym02",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2593ym02--22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6400.0,
+    "special_price": 5820.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6400.0,
+      "special_price": 5820.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:23"
+    }
+  ]
+}

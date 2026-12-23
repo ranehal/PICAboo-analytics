@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125179",
+    "sku": "T32V35RPRNG",
+    "name": "Toshiba 32 Inch HD Bezel-Less Smart LED TV (32V35RP)",
+    "slug": "toshiba-32-inch-hd-bezel-less-smart-led-tv-32v35rp",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/3/2/32v35rp-23-12-26-5.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 31900.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 31900.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:34:43"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125154",
+    "sku": "ATPGRSEXA",
+    "name": "Amazingthing TITAN PRO Grip Ring Set for iPhone Duo-Blue",
+    "slug": "amazingthing-titan-pro-grip-ring-set-for-iphone-duo-blue",
+    "category_id": "202",
+    "category_name": "Others ",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/i/titan-pro-grip-set-22-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 4490.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 4490.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:38:38"
+    }
+  ]
+}

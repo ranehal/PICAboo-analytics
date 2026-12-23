@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125125",
+    "sku": "T2598SM07RYW",
+    "name": "Titan Quartz Silver Dial Women\u2019s Watch (2598SM07)",
+    "slug": "titan-quartz-silver-dial-women-s-watch-2598sm07",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/5/2598sm07--22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6550.0,
+    "special_price": 5950.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6550.0,
+      "special_price": 5950.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:23"
+    }
+  ]
+}

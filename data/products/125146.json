@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125146",
+    "sku": "FVPASWADR",
+    "name": "Fastrack Vivid Pro AMOLED Smart Watch",
+    "slug": "fastrack-vivid-pro-amoled-smart-watch",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/f/a/fastrack-vivid-pro-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3850.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3850.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:37:15"
+    }
+  ]
+}

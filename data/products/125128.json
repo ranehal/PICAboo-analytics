@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125128",
+    "sku": "A1500DEXA",
+    "name": "Amazingthing TITAN Max Case for iPhone 17 Series (1500D Black)",
+    "slug": "amazingthing-titan-max-case-for-iphone-17-series-1500d-black",
+    "category_id": "1742",
+    "category_name": "Case & Cover",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/1/5/1500d-22-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3999.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3999.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:38:20"
+    }
+  ]
+}

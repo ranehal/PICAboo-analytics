@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125162",
+    "sku": "NU2606YM04RYW",
+    "name": "Titan Raga Viva Quartz Analog Women\u2019s Watch (NU2606YM04)",
+    "slug": "titan-raga-viva-quartz-analog-women-s-watch-nu2606ym04",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2606ym04-23-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9600.0,
+    "special_price": 8720.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9600.0,
+      "special_price": 8720.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:28"
+    }
+  ]
+}

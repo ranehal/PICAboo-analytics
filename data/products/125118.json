@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125118",
+    "sku": "VDPB058KHS",
+    "name": "VEN-DENS 10000mAh 4-in-1 Power Bank with Cable (VD-PB058)",
+    "slug": "ven-dens-10000mah-4-in-1-power-bank-with-cable-vd-pb058",
+    "category_id": "203",
+    "category_name": "Power Bank",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/v/d/vd-pb058-22-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1600.0,
+    "special_price": 745.0,
+    "discount": 53.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1600.0,
+      "special_price": 745.0,
+      "discount": 53.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:37:46"
+    }
+  ]
+}

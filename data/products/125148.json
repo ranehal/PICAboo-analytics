@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125148",
+    "sku": "AWS12A46MMGPSCMA",
+    "name": "Apple Watch Series 12 Aluminium 46mm (GPS)",
+    "slug": "apple-watch-series-12-aluminium-46mm-gps",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/p/apple-watch-series-12-aluminium-46mm-_gps_-12-22-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 62499.0,
+    "special_price": 55399.0,
+    "discount": 11.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 62499.0,
+      "special_price": 55399.0,
+      "discount": 11.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:36:53"
+    }
+  ]
+}

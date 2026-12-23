@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125119",
+    "sku": "NU2638YL01RYW",
+    "name": "Titan Quartz Analog Black Dial Women\u2019s Watch (NU2638YL01)",
+    "slug": "titan-quartz-analog-black-dial-women-s-watch-nu2638yl01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2638yl01--22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6150.0,
+    "special_price": 5590.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6150.0,
+      "special_price": 5590.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:42:01"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125126",
+    "sku": "NU1802NM01RYW",
+    "name": "Titan Quartz Analog Silver Dial Men's Watch (NU1802NM01)",
+    "slug": "titan-quartz-analog-silver-dial-men-s-watch-nu1802nm01",
+    "category_id": "566",
+    "category_name": "Men's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu1802nm01-22-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9350.0,
+    "special_price": 8500.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9350.0,
+      "special_price": 8500.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:40:48"
+    }
+  ]
+}

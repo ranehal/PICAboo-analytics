@@ -60,7 +60,7 @@
     "name": "Case & Cover",
     "slug": "cases-covers",
     "parent_id": "197",
-    "prod_count": 49
+    "prod_count": 54
   },
   {
     "id": "201",
@@ -438,7 +438,7 @@
     "name": "Induction Cooker",
     "slug": "induction-cooker",
     "parent_id": "7",
-    "prod_count": 77
+    "prod_count": 78
   },
   {
     "id": "441",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 634
+    "prod_count": 641
   },
   {
     "id": "3915",
@@ -522,7 +522,7 @@
     "name": "Men's Watches",
     "slug": "mens-watch",
     "parent_id": "1837",
-    "prod_count": 2176
+    "prod_count": 2185
   },
   {
     "id": "3480",
@@ -648,7 +648,7 @@
     "name": "Others ",
     "slug": "mobile-accessories-others",
     "parent_id": "197",
-    "prod_count": 224
+    "prod_count": 227
   },
   {
     "id": "1983",
@@ -690,7 +690,7 @@
     "name": "Power Bank",
     "slug": "power-bank",
     "parent_id": "197",
-    "prod_count": 382
+    "prod_count": 384
   },
   {
     "id": "3135",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 451
+    "prod_count": 457
   },
   {
     "id": "1765",
@@ -956,7 +956,7 @@
     "name": "Television",
     "slug": "television",
     "parent_id": "",
-    "prod_count": 228
+    "prod_count": 230
   },
   {
     "id": "418",
@@ -1075,7 +1075,7 @@
     "name": "Women's Watches",
     "slug": "womens-watch",
     "parent_id": "1837",
-    "prod_count": 478
+    "prod_count": 492
   },
   {
     "id": "239",

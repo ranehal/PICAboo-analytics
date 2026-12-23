@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125180",
+    "sku": "2649WM06RYW",
+    "name": "Titan Brown Dial Gold Stainless Steel Strap Women\u2019s Watch (2649WM06)",
+    "slug": "titan-brown-dial-gold-stainless-steel-strap-women-s-watch-2649wm06",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/6/2649wm06-23-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9800.0,
+    "special_price": 8900.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9800.0,
+      "special_price": 8900.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:23"
+    }
+  ]
+}

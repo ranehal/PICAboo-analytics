@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125131",
+    "sku": "NU2628SM01RYW",
+    "name": "Titan Analog Blue Dial Women\u2019s Watch (NU2628SM01)",
+    "slug": "titan-analog-blue-dial-women-s-watch-nu2628sm01",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2628sm01-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6750.0,
+    "special_price": 6130.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6750.0,
+      "special_price": 6130.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:23"
+    }
+  ]
+}

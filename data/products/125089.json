@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125089",
+    "sku": "OOICA12IHW",
+    "name": "Ocean 2200W Induction Cooker (OICA12)",
+    "slug": "ocean-2200w-induction-cooker-oica12",
+    "category_id": "74",
+    "category_name": "Induction Cooker",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/i/oica12-22-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6385.0,
+    "special_price": 5964.0,
+    "discount": 7.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6385.0,
+      "special_price": 5964.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:35:14"
+    }
+  ]
+}

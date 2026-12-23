@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125165",
+    "sku": "NU95274WL03RYW",
+    "name": "Titan Raga Showstopper Quartz Analog Women\u2019s Watch (NU95274WL03)",
+    "slug": "titan-raga-showstopper-quartz-analog-women-s-watch-nu95274wl03",
+    "category_id": "568",
+    "category_name": "Women's Watches",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu95274wl03-23-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9729.0,
+    "special_price": 8840.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9729.0,
+      "special_price": 8840.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:23"
+    }
+  ]
+}

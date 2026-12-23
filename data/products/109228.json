@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "109228",
+    "sku": "TNT2760WM01RYW",
+    "name": "Titan Karishma Rose Gold Strap Watch for Women (2760WM01)",
+    "slug": "titan-karishma-rose-gold-strap-watch-for-women-nt2760wm01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/t/nt2760wm01-10-4-25-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9257.0,
+    "special_price": 8410.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9257.0,
+      "special_price": 8410.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:40:48"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125164",
+    "sku": "ATMACEXA",
+    "name": "Amazingthing MINIMAL Air Case for iPhone 17/18 Series",
+    "slug": "amazingthing-minimal-air-case-for-iphone-17-18-series",
+    "category_id": "1742",
+    "category_name": "Case & Cover",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/i/minimal-air-23-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1990.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1990.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:38:20"
+    }
+  ]
+}

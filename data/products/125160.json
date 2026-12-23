@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125160",
+    "sku": "T2598BM02RYW",
+    "name": "Titan Karishma Analog Silver Dial Women\u2019s Watch (2598BM02)",
+    "slug": "titan-karishma-analog-silver-dial-women-s-watch-2598bm02",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/2/5/2598bm02-23-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6950.0,
+    "special_price": 6310.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6950.0,
+      "special_price": 6310.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:41:28"
+    }
+  ]
+}

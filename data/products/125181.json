@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125181",
+    "sku": "NU2468YM04RYW",
+    "name": "Titan Quartz Analog White Dial Metal Strap Women\u2019s Watch (NU2468YM04)",
+    "slug": "titan-quartz-analog-white-dial-metal-strap-women-s-watch-nu2468ym04",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2468ym04-23-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 9919.0,
+    "special_price": 9010.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 9919.0,
+      "special_price": 9010.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:40:11"
+    }
+  ]
+}

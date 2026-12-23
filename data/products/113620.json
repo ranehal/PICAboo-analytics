@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "113620",
+    "sku": "ASE3A44MGCMA",
+    "name": "Apple Watch SE 3 Aluminium 44mm (GPS)",
+    "slug": "apple-watch-se-3-aluminium-44mm-gps",
+    "category_id": "226",
+    "category_name": "Smart Watch",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/a/p/apple-se3-mid-27-10-25-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 42000.0,
+    "special_price": 33399.0,
+    "discount": 20.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 42000.0,
+      "special_price": 33399.0,
+      "discount": 20.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-23 06:36:48"
+    }
+  ]
+}
