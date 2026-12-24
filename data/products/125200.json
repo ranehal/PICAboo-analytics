@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125200",
+    "sku": "T43V37SPTSB",
+    "name": "Toshiba 43 Inch FHD Smart LED TV (43V37SP)",
+    "slug": "toshiba-43-inch-fhd-smart-led-tv-43v37sp",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/4/3/43v37sp-23-12-26-5.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 48490.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 48490.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:13:19"
+    }
+  ]
+}

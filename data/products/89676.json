@@ -10,10 +10,10 @@
     "unit": "g",
     "unit_value": 1.0,
     "price": 3890.0,
-    "special_price": 3079.0,
+    "special_price": 3090.0,
     "discount": 21.0,
     "stock_available": 1,
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -358,6 +358,13 @@
       "discount": 21.0,
       "stock_available": 1,
       "scraped_at": "2026-10-15 03:38:39"
+    },
+    {
+      "price": 3890.0,
+      "special_price": 3090.0,
+      "discount": 21.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:18"
     }
   ]
 }

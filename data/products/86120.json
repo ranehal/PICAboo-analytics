@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "86120",
+    "sku": "TNN1767SL01RYW",
+    "name": "TITAN NN1767SL01 Analog Men\u2019s Watch",
+    "slug": "titan-nn1767sl01-analog-men-s-watch",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/n/nn1767sl01.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8800.0,
+    "special_price": 8000.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8800.0,
+      "special_price": 8000.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:12"
+    }
+  ]
+}

@@ -10,10 +10,10 @@
     "unit": null,
     "unit_value": null,
     "price": 5499.0,
-    "special_price": 5240.0,
-    "discount": 5.0,
+    "special_price": 5130.0,
+    "discount": 7.0,
     "stock_available": 1,
-    "is_atl": 0
+    "is_atl": 1
   },
   "history": [
     {
@@ -799,6 +799,13 @@
       "discount": 5.0,
       "stock_available": 1,
       "scraped_at": "2026-12-23 06:42:13"
+    },
+    {
+      "price": 5499.0,
+      "special_price": 5130.0,
+      "discount": 7.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:16"
     }
   ]
 }

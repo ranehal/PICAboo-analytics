@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "90320",
+    "sku": "TNP1802SL07RYW",
+    "name": "TITAN 1802SL07 Workwear Men's Watch with Silver Dial & Leather Strap",
+    "slug": "titan-np1802sl07-workwear-watch-with-silver-dial-leather-strap",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/p/np1802sl07-emi_1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 6950.0,
+    "special_price": 6310.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 6950.0,
+      "special_price": 6310.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:19"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125220",
+    "sku": "T50C350RPTSB",
+    "name": "Toshiba 50 Inch 4K UHD Bezel-Less Smart TV (50C350RP)",
+    "slug": "toshiba-50-inch-4k-uhd-bezel-less-smart-tv-50c350rp",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/5/0/50c350rp-23-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 70900.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 70900.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:12:55"
+    }
+  ]
+}

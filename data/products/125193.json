@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125193",
+    "sku": "L50UA8450PSARNG",
+    "name": "LG UA84 UHD AI 50 Inch 4K Smart TV (50UA8450PSA)",
+    "slug": "lg-ua84-uhd-ai-50-inch-4k-smart-tv-50ua8450psa",
+    "category_id": "29",
+    "category_name": "Television",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/5/0/50ua8450psa-23-12-26-5.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 97900.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 97900.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:13:19"
+    }
+  ]
+}

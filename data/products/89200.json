@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "89200",
+    "sku": "TNP2593SM01RYW",
+    "name": "TITAN NP2593SM01 Silver Dial Silver Stainless Steel Strap Watch for Women",
+    "slug": "titan-np2593sm01-silver-dial-silver-stainless-steel-strap-watch-for-women",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/p/np2593sm01.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 5750.0,
+    "special_price": 5220.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 5750.0,
+      "special_price": 5220.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:18"
+    }
+  ]
+}

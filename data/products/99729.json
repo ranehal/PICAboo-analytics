@@ -10,8 +10,8 @@
     "unit": null,
     "unit_value": null,
     "price": 1925.0,
-    "special_price": 1770.0,
-    "discount": 8.0,
+    "special_price": 1720.0,
+    "discount": 11.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -799,6 +799,13 @@
       "discount": 8.0,
       "stock_available": 1,
       "scraped_at": "2026-12-23 06:37:43"
+    },
+    {
+      "price": 1925.0,
+      "special_price": 1720.0,
+      "discount": 11.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:16:13"
     }
   ]
 }

@@ -60,7 +60,7 @@
     "name": "Case & Cover",
     "slug": "cases-covers",
     "parent_id": "197",
-    "prod_count": 54
+    "prod_count": 60
   },
   {
     "id": "201",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 641
+    "prod_count": 655
   },
   {
     "id": "3915",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 279
+    "prod_count": 280
   },
   {
     "id": "47",
@@ -648,7 +648,7 @@
     "name": "Others ",
     "slug": "mobile-accessories-others",
     "parent_id": "197",
-    "prod_count": 227
+    "prod_count": 228
   },
   {
     "id": "1983",
@@ -956,7 +956,7 @@
     "name": "Television",
     "slug": "television",
     "parent_id": "",
-    "prod_count": 230
+    "prod_count": 239
   },
   {
     "id": "418",
@@ -970,7 +970,7 @@
     "name": "Toshiba",
     "slug": "toshiba-television",
     "parent_id": "29",
-    "prod_count": 0
+    "prod_count": 1
   },
   {
     "id": "2057",

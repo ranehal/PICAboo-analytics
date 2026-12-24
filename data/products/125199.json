@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125199",
+    "sku": "ATPGRSCCEXA",
+    "name": "Amazingthing TITAN PRO Grip Ring Set Clear Case for iPhone 17/18 Pro Max Series",
+    "slug": "amazingthing-titan-pro-grip-ring-set-clear-case-for-iphone-17-18-pro-max-series",
+    "category_id": "1742",
+    "category_name": "Case & Cover",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/i/titan-pro-grip-ring-23-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 3990.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 3990.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:16:50"
+    }
+  ]
+}

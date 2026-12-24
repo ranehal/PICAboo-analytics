@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "89121",
+    "sku": "T1870SM01RYW",
+    "name": "Titan 1870SM01 Trendsetters Light Champ Dial Men\u2019s Watch",
+    "slug": "titan-1870sm01-trendsetters-light-champ-dial-men-s-watch",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/i/titan-1870sm01-3.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 8600.0,
+    "special_price": 7810.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 8600.0,
+      "special_price": 7810.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:18"
+    }
+  ]
+}

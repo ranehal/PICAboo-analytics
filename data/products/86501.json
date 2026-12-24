@@ -9,9 +9,9 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/c/m/cmtp4d7a2smm-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 10319.0,
-    "special_price": 8599.0,
-    "discount": 17.0,
+    "price": 10660.0,
+    "special_price": 8670.0,
+    "discount": 19.0,
     "stock_available": 1,
     "is_atl": 0
   },
@@ -239,6 +239,13 @@
       "discount": 17.0,
       "stock_available": 1,
       "scraped_at": "2026-09-15 20:05:50"
+    },
+    {
+      "price": 10660.0,
+      "special_price": 8670.0,
+      "discount": 19.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:19:14"
     }
   ]
 }

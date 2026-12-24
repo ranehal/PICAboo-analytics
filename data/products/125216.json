@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125216",
+    "sku": "ATCPGEXA",
+    "name": "Amazingthing TITAN + Care Privacy Glass for iPhone 18 Pro & Pro Max",
+    "slug": "amazingthing-titan-care-privacy-glass-for-iphone-18-pro-pro-max",
+    "category_id": "197",
+    "category_name": "Mobile Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/t/t/ttitan_care-privacy-glass-23-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1790.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 1790.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:15:03"
+    }
+  ]
+}

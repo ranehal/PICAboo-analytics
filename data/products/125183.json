@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "125183",
+    "sku": "NU2783WM01RYW",
+    "name": "Titan Workwear Quartz Analog Women\u2019s Watch (NU2783WM01)",
+    "slug": "titan-workwear-quartz-analog-women-s-watch-nu2783wm01",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/u/nu2783wm01-23-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 10600.0,
+    "special_price": 9630.0,
+    "discount": 9.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 10600.0,
+      "special_price": 9630.0,
+      "discount": 9.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:18:49"
+    }
+  ]
+}

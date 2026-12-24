@@ -1,0 +1,27 @@
+{
+  "product": {
+    "id": "100374",
+    "sku": "TUDRV35MTSB",
+    "name": "Toshiba 32 Inch HD Android Smart TV (32V35MP)",
+    "slug": "toshiba-32-inch-hd-android-smart-tv-32v35mp",
+    "category_id": "3476",
+    "category_name": "Toshiba",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/n/o/now--9-3-24-----only-officiallogo.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 30900.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "is_atl": 1
+  },
+  "history": [
+    {
+      "price": 30900.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-24 00:14:34"
+    }
+  ]
+}
