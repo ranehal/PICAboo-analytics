@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125246",
+    "sku": "HOCOGM50ADR",
+    "name": "HOCO Wired Mouse (GM50)",
+    "slug": "hoco-wired-mouse-gm50",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/g/m/gm50-24-12-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 500.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 500.0,
+    "max_price": 500.0,
+    "avg_price": 500.0,
+    "prev_price": null,
+    "changed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 500.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-25 14:08:52"
+    }
+  ]
+}

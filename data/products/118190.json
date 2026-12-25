@@ -13,6 +13,14 @@
     "special_price": 3090.0,
     "discount": 16.0,
     "stock_available": 1,
+    "hist_days": 57,
+    "min_price": 2640.0,
+    "max_price": 3090.0,
+    "avg_price": 2699.51,
+    "prev_price": 3040.0,
+    "changed_at": "2026-12-09",
+    "first_seen": "2026-08-06",
+    "last_seen": "2026-12-25",
     "is_atl": 0
   },
   "history": [
@@ -407,6 +415,13 @@
       "discount": 16.0,
       "stock_available": 1,
       "scraped_at": "2026-12-24 00:18:29"
+    },
+    {
+      "price": 3690.0,
+      "special_price": 3090.0,
+      "discount": 16.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-25 14:09:29"
     }
   ]
 }

@@ -46,14 +46,14 @@
     "name": "Bluetooth Headphone",
     "slug": "bluetooth-headphone",
     "parent_id": "197",
-    "prod_count": 308
+    "prod_count": 312
   },
   {
     "id": "148",
     "name": "Camera Accessories",
     "slug": "camera-accessories",
     "parent_id": "197",
-    "prod_count": 44
+    "prod_count": 49
   },
   {
     "id": "1742",
@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 414
+    "prod_count": 415
   },
   {
     "id": "167",
@@ -354,7 +354,7 @@
     "name": "Headset",
     "slug": "headphone-headset",
     "parent_id": "20",
-    "prod_count": 91
+    "prod_count": 94
   },
   {
     "id": "3984",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 280
+    "prod_count": 281
   },
   {
     "id": "47",
@@ -648,7 +648,7 @@
     "name": "Others ",
     "slug": "mobile-accessories-others",
     "parent_id": "197",
-    "prod_count": 228
+    "prod_count": 229
   },
   {
     "id": "1983",
@@ -746,7 +746,7 @@
     "name": "Router & Networking",
     "slug": "networking-accessories",
     "parent_id": "20",
-    "prod_count": 198
+    "prod_count": 199
   },
   {
     "id": "3490",
@@ -956,7 +956,7 @@
     "name": "Television",
     "slug": "television",
     "parent_id": "",
-    "prod_count": 239
+    "prod_count": 246
   },
   {
     "id": "418",

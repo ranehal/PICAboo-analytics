@@ -13,6 +13,14 @@
     "special_price": 0.0,
     "discount": 0.0,
     "stock_available": 1,
+    "hist_days": 84,
+    "min_price": 79999.0,
+    "max_price": 99999.0,
+    "avg_price": 91366.63,
+    "prev_price": 96399.0,
+    "changed_at": "2026-12-07",
+    "first_seen": "2026-08-02",
+    "last_seen": "2026-12-18",
     "is_atl": 0
   },
   "history": [

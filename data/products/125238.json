@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125238",
+    "sku": "HHI35ADR",
+    "name": "Hoco 300Mbps Wi-Fi 4 Repeater (HI35)",
+    "slug": "hoco-300mbps-wi-fi-4-repeater-hi35",
+    "category_id": "325",
+    "category_name": "Router & Networking",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/i/hi35-24-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1600.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 1600.0,
+    "max_price": 1600.0,
+    "avg_price": 1600.0,
+    "prev_price": null,
+    "changed_at": "2026-12-25",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 1600.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-25 14:09:28"
+    }
+  ]
+}
