@@ -232,6 +232,7 @@ p{text-wrap:pretty}
   text-transform:uppercase;letter-spacing:.04em;font-variant-numeric:tabular-nums;
   box-shadow:0 1px 3px rgba(0,0,0,.25);
 }
+.alert-bar.flat,#alertBar.flat{background:rgba(148,163,184,.1);border-color:rgba(148,163,184,.35);color:inherit}
 .badge-atl{background:var(--gold);color:#1a1000}
 .badge-disc{background:var(--green);color:#03140d;top:1rem;right:1rem;left:auto}
 .badge-out{background:#2a0f14;border:1px solid rgba(240,82,82,.6);color:#ff8a8a;top:auto;bottom:auto;left:1rem;top:132px}
@@ -724,7 +725,16 @@ async function openModal(p){
   }
 
   const alertBar=document.getElementById('alertBar');
-  if(curr<=low){
+  const moved=high>=low*1.03&&high-low>=1; // a price that never changed always equals its own minimum
+  alertBar.classList.toggle('flat',!moved);
+  if(!moved){
+    const since=new Date((h[0].scraped_at||'').trim().replace(' ','T'));
+    document.getElementById('alertMsg').textContent=
+      `No real price change${isNaN(since)?'':' since '+since.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}. This is the normal price, not a low.`;
+    alertBar.classList.add('show');
+  } else if(p.stock_available===0){
+    alertBar.classList.remove('show');
+  } else if(curr<=low*1.005){
     document.getElementById('alertMsg').textContent=
       `🔥 ALL-TIME LOW PRICE! This product is currently at its lowest recorded price (৳${curr.toLocaleString()}).`;
     alertBar.classList.add('show');
@@ -767,7 +777,7 @@ function renderChart(h, unit, unitVal){
         borderColor:'#7c3aed',backgroundColor:grad,
         borderWidth:2.5,pointBackgroundColor:'#06b6d4',
         pointBorderColor:'#fff',pointRadius:4,pointHoverRadius:6,
-        fill:true,tension:.4
+        fill:true,stepped:true
       }]
     },
     options:{
@@ -881,5 +891,6 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 
 init();
 </script>
+<script src="god-kit.js?v=202612251958" data-store="pickaboo" defer></script>
 </body>
 </html>

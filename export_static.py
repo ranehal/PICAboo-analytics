@@ -3,6 +3,8 @@ Export SQLite database to static JSON files for GitHub Pages hosting.
 """
 import os, sqlite3, json, sys, io
 
+from price_rules import is_low, summarise_rows
+
 # Fix console encoding safely without closing underlying stream
 try:
     if hasattr(sys.stdout, 'reconfigure'):
@@ -59,12 +61,7 @@ def export():
 
     # 3. Products
     products = cursor.execute("""
-        SELECT p.*, h.price, h.special_price, h.discount, h.stock_available,
-        (COALESCE(NULLIF(h.special_price,0), h.price) <= (
-            SELECT MIN(COALESCE(NULLIF(special_price,0), price))
-            FROM price_history
-            WHERE product_id = p.id
-        )) as is_atl
+        SELECT p.*, h.price, h.special_price, h.discount, h.stock_available
         FROM products p
         JOIN (
             SELECT product_id, price, special_price, discount, stock_available
@@ -74,8 +71,18 @@ def export():
         ORDER BY p.rowid DESC
     """).fetchall()
 
+    raw = conn.cursor()
+    raw.row_factory = None
+    summary = summarise_rows(raw.execute("""
+        SELECT product_id, scraped_at, COALESCE(NULLIF(special_price,0), price)
+        FROM price_history ORDER BY product_id, scraped_at"""))
+    for p in products:
+        p.update(summary.get(p["id"], {}))
+        price = p["special_price"] or p["price"]
+        p["is_atl"] = int(p["stock_available"] == 1 and is_low(price, p.get("min_price"), p.get("max_price")))
+
     with open("data/products.json", "w", encoding="utf-8") as f:
-        json.dump(products, f, indent=2)
+        json.dump(products, f, separators=(",", ":"))
 
     # 4. Product Details / History
     for p in products:

@@ -1407,7 +1407,7 @@ def products():
     select_sql = f"""
         SELECT p.*, cur.price, cur.special_price, cur.discount, cur.stock_available, cur.eff,
                hs.hist_min, hs.hist_max, hs.hist_avg,
-               (cur.eff <= hs.hist_min) AS is_atl,
+               (cur.eff <= hs.hist_min*1.005 AND hs.hist_max >= hs.hist_min*1.03 AND hs.hist_max - hs.hist_min >= 1) AS is_atl,
                ROUND((hs.hist_max - cur.eff)*100.0 / hs.hist_max, 1) AS drop_pct
     """
     total = q1(f"SELECT COUNT(*) AS c {base_sql}", params).get('c', 0)
@@ -1419,7 +1419,7 @@ def product_detail(pid):
     p = q1(f"""
         SELECT p.*, cur.price, cur.special_price, cur.discount, cur.stock_available, cur.eff,
                hs.hist_min, hs.hist_max, hs.hist_avg,
-               (cur.eff <= hs.hist_min) AS is_atl,
+               (cur.eff <= hs.hist_min*1.005 AND hs.hist_max >= hs.hist_min*1.03 AND hs.hist_max - hs.hist_min >= 1) AS is_atl,
                ROUND((hs.hist_max - cur.eff)*100.0 / hs.hist_max, 1) AS drop_pct
         FROM products p
         JOIN ({LATEST_H}) cur ON p.id = cur.product_id
