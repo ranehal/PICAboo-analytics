@@ -9,18 +9,18 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/t/e/tecno-pova-curve-2--20-8-26-1.jpg",
     "unit": "g",
     "unit_value": 5.0,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "hist_days": 102,
+    "price": 36999.0,
+    "special_price": 34999.0,
+    "discount": 5.0,
+    "stock_available": 1,
+    "hist_days": 103,
     "min_price": 31999.0,
     "max_price": 36999.0,
-    "avg_price": 35593.44,
+    "avg_price": 35581.31,
     "prev_price": 34099.0,
     "changed_at": "2026-12-07",
     "first_seen": "2026-08-02",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-26",
     "is_atl": 0
   },
   "history": [
@@ -828,6 +828,13 @@
       "discount": 0.0,
       "stock_available": 0,
       "scraped_at": "2026-12-25 14:04:36"
+    },
+    {
+      "price": 36999.0,
+      "special_price": 34999.0,
+      "discount": 5.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-26 20:36:48"
     }
   ]
 }

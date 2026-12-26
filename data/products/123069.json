@@ -9,18 +9,18 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/p/8/p80-9-24-26-4.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
+    "price": 18490.0,
     "special_price": 0.0,
     "discount": 0.0,
-    "stock_available": 0,
-    "hist_days": 43,
+    "stock_available": 1,
+    "hist_days": 44,
     "min_price": 17299.0,
     "max_price": 18490.0,
-    "avg_price": 17679.67,
+    "avg_price": 17696.91,
     "prev_price": 17299.0,
     "changed_at": "2026-12-24",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "is_atl": 0
   },
   "history": [
@@ -555,6 +555,13 @@
       "discount": 0.0,
       "stock_available": 0,
       "scraped_at": "2026-12-25 14:04:40"
+    },
+    {
+      "price": 18490.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-26 20:36:51"
     }
   ]
 }
