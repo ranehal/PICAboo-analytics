@@ -4,21 +4,33 @@ Gadget & electronics price tracker, discount analyzer, and SQLite trend store fo
 
 ---
 
-## 🌐 Dashboard & Live Preview
+<!-- launch -->
+## 🎬 Launch film
 
-![Dashboard Preview](screenshots/dashboard.png)
+<p align="center">
+  <a href=".github/media/launch.mp4"><img src=".github/media/launch.gif" width="100%" alt="Pickaboo Analytics launch film, silent preview. Select it to open the full film with sound."></a>
+</p>
 
----
+<p align="center">
+  <b><a href="https://ranehal.github.io/PICAboo-analytics/">Open the live dashboard</a></b> ·
+  <a href=".github/media/launch.mp4">Watch the full film with sound</a> (1080p, 20 s) ·
+  <a href=".github/media/SPEC.md">Read the film spec</a>
+</p>
 
-## 📈 Price History & Historical Analytics
+One technical drawing sheet, 5900 × 3300 px. Dimension lines measure taka instead of millimetres.
 
-![Price History & Charts](screenshots/price_history.png)
+## 🌐 The dashboard
 
----
+<table>
+  <tr>
+    <td width="76%"><a href="https://ranehal.github.io/PICAboo-analytics/"><img src=".github/media/launch-desktop.jpg" alt="Pickaboo Analytics on a desktop screen"></a></td>
+    <td width="24%"><a href="https://ranehal.github.io/PICAboo-analytics/"><img src=".github/media/launch-phone.jpg" alt="Pickaboo Analytics on a phone"></a></td>
+  </tr>
+</table>
 
-## 🔍 Features & Interactive Exploration
+A technical drawing sheet: thin lines, one violet accent. It adapts to desktop, tablet and phone.
 
-![Features & Category View](screenshots/features.png)
+In the data behind the film (2 August 2026 to 26 December 2026): **14,514** products, **2,786** with a price that moved, **707** at a real low. A price counts as a low only if it has been at least 3% and ৳1 higher before.
 
 ---
 
