@@ -1,0 +1,18 @@
+/* PICAboo: a gadget's spec sheet. Brushed-aluminium greys, hairline callouts, one violet, measurements in mono. */
+:root{--bg:#dfe1e6;--surface:#f4f5f7;--surface2:#fff;--surface3:#e8eaee;--side:#e8eaee;--purple:#5b2bd9;--purple-light:#4a1fc0;--purple-soft:#5b2bd91a;--cyan:#33353d;--gold:#7a4d00;--green:#0a7a4b;--red:#c0271d;--glass:#fff;--glass2:#f4f5f7;--border:#16181f24;--border2:#16181f40;--border3:#16181f66;--text:#16181f;--muted:#4b4f5c;--muted2:#5d6170;--ring:0 0 0 2px #fff,0 0 0 4px #5b2bd9;--r-card:6px;--r-ctl:6px;--r-sm:4px}
+body,button,input,select{font-family:"Instrument Sans",system-ui,sans-serif}body{background:var(--bg)}
+.header{background:#f4f5f7;border-bottom:1px solid #16181f;backdrop-filter:none}
+.logo{font-weight:700;font-size:1.35rem;letter-spacing:-.03em;background:none;-webkit-text-fill-color:currentColor;color:#5b2bd9}.logo span{color:#16181f;-webkit-text-fill-color:#16181f}
+.hstat-val,.price,.cat-badge,.count-chip{font-family:"DM Mono",monospace;font-weight:500}.hstat-val{color:#16181f}
+.section-title{font-size:clamp(1.8rem,3.4vw,3.2rem);font-weight:600;letter-spacing:-.045em;line-height:1}
+.sidebar{border-right:1px solid #16181f33}.cat-parent{border-radius:4px}.cat-parent.active{background:#16181f;color:#fff}
+/* the grid is one ruled sheet: cells share hairlines instead of floating as cards */
+.grid{gap:0;border-top:1px solid #16181f;border-left:1px solid #16181f40;background:#f4f5f7}
+.card{border:0;border-right:1px solid #16181f40;border-bottom:1px solid #16181f40;border-radius:0;background:#f4f5f7;box-shadow:none;position:relative;transition:background .18s}
+.card-img-wrap{background:#fff;border-radius:0;border:0}
+.card-name{color:#16181f}.price{font-size:1.35rem;letter-spacing:-.04em;color:#16181f}
+@media(hover:hover){.card:hover{background:#fff;transform:none;box-shadow:inset 0 0 0 2px #5b2bd9}}
+.btn-atl{background:#5b2bd9;color:#fff;border-color:#5b2bd9}.pager-btn{background:#fff;color:#16181f}
+.modal{background:#f4f5f7;color:#16181f;border-radius:8px}
+god-kit{--ink:#f4f5f7;--ink2:#fff;--ink3:#e0e2e8;--paper:#16181f;--paper2:#40434e;--paper3:#5d6170;--rule:#c4c7d0;--taka:#5b2bd9;--chili:#c0271d;--haldi:#7a4d00}
+@media(max-width:860px){.layout{display:block}.sidebar{position:static;width:auto;height:auto;border:0;padding:0}.sidebar-head{display:none}.cat-tree{display:flex;overflow-x:auto;gap:6px;padding:12px;scrollbar-width:none;max-height:none;height:auto}.cat-tree>*,.cat-parent{flex:none;white-space:nowrap;margin:0}.cat-parent{background:#f4f5f7;min-height:40px;padding:0 12px}.cat-children,.cat-arrow{display:none!important}.main{padding:14px 0}.main-head{padding:0 14px}}
