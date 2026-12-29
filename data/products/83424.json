@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "83424",
+    "sku": "OPBZ2ANCMOV",
+    "name": "OnePlus Buds Z2 ANC True Wireless Earbud",
+    "slug": "oneplus-buds-z2-anc-true-wireless-earbuds",
+    "category_id": "2057",
+    "category_name": "True Wireless Earbuds",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/o/n/oneplus-buds-z2-anc-true-wireless-earbuds-black-emi-logo-w-logo.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
+    "hist_days": 0,
+    "min_price": null,
+    "max_price": null,
+    "avg_price": null,
+    "prev_price": null,
+    "changed_at": null,
+    "first_seen": null,
+    "last_seen": null,
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-12-29 00:41:55"
+    }
+  ]
+}

@@ -10,18 +10,18 @@
     "unit": null,
     "unit_value": null,
     "price": 7650.0,
-    "special_price": 6350.0,
-    "discount": 17.0,
+    "special_price": 6090.0,
+    "discount": 20.0,
     "stock_available": 1,
-    "hist_days": 18,
-    "min_price": 6350.0,
+    "hist_days": 19,
+    "min_price": 6090.0,
     "max_price": 6350.0,
-    "avg_price": 6350.0,
-    "prev_price": null,
-    "changed_at": "2026-12-03",
+    "avg_price": 6340.37,
+    "prev_price": 6350.0,
+    "changed_at": "2026-12-29",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-26",
-    "is_atl": 0
+    "last_seen": "2026-12-29",
+    "is_atl": 1
   },
   "history": [
     {
@@ -149,6 +149,13 @@
       "discount": 17.0,
       "stock_available": 1,
       "scraped_at": "2026-12-26 20:37:13"
+    },
+    {
+      "price": 7650.0,
+      "special_price": 6090.0,
+      "discount": 20.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-29 00:40:27"
     }
   ]
 }

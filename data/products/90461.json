@@ -9,18 +9,18 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/h/l/hl7757-8-1-25.jpg_1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 0.0,
-    "special_price": 0.0,
-    "discount": 0.0,
-    "stock_available": 0,
-    "hist_days": 113,
+    "price": 10850.0,
+    "special_price": 5617.0,
+    "discount": 48.0,
+    "stock_available": 1,
+    "hist_days": 114,
     "min_price": 5490.0,
     "max_price": 6190.0,
-    "avg_price": 5925.1,
-    "prev_price": 5690.0,
-    "changed_at": "2026-12-10",
+    "avg_price": 5919.99,
+    "prev_price": 5779.0,
+    "changed_at": "2026-12-29",
     "first_seen": "2026-08-06",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-29",
     "is_atl": 0
   },
   "history": [
@@ -835,6 +835,13 @@
       "discount": 0.0,
       "stock_available": 0,
       "scraped_at": "2026-12-26 20:37:43"
+    },
+    {
+      "price": 10850.0,
+      "special_price": 5617.0,
+      "discount": 48.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-29 00:40:49"
     }
   ]
 }

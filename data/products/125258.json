@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125258",
+    "sku": "MJK805FNI",
+    "name": "Miyako Electric Kettle 1.8 Liter (MJK-805)",
+    "slug": "miyako-electric-kettle-1-8-liter-mjk-805",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/j/mjk-28-12-2026.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1500.0,
+    "special_price": 1290.0,
+    "discount": 14.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 1290.0,
+    "max_price": 1290.0,
+    "avg_price": 1290.0,
+    "prev_price": null,
+    "changed_at": "2026-12-29",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 1500.0,
+      "special_price": 1290.0,
+      "discount": 14.0,
+      "stock_available": 1,
+      "scraped_at": "2026-12-29 00:42:25"
+    }
+  ]
+}

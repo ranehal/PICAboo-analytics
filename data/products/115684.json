@@ -9,10 +9,10 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/x/1/x13-11-8-26-4.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 4999.0,
-    "special_price": 4349.0,
-    "discount": 13.0,
-    "stock_available": 1,
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
     "hist_days": 85,
     "min_price": 4349.0,
     "max_price": 7999.0,
@@ -21,7 +21,7 @@
     "changed_at": "2026-12-22",
     "first_seen": "2026-08-06",
     "last_seen": "2026-12-26",
-    "is_atl": 1
+    "is_atl": 0
   },
   "history": [
     {
@@ -828,6 +828,13 @@
       "discount": 13.0,
       "stock_available": 1,
       "scraped_at": "2026-12-26 20:39:39"
+    },
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2026-12-29 00:42:38"
     }
   ]
 }

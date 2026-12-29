@@ -32,7 +32,7 @@
     "name": "Air Purifier",
     "slug": "air-purifier",
     "parent_id": "7",
-    "prod_count": 64
+    "prod_count": 65
   },
   {
     "id": "3926",
@@ -67,7 +67,7 @@
     "name": "Charger & Adapter",
     "slug": "charger",
     "parent_id": "197",
-    "prod_count": 547
+    "prod_count": 550
   },
   {
     "id": "3565",
@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 415
+    "prod_count": 416
   },
   {
     "id": "167",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1030
+    "prod_count": 1034
   },
   {
     "id": "4312",
@@ -228,7 +228,7 @@
     "name": "Fan",
     "slug": "fan",
     "parent_id": "7",
-    "prod_count": 229
+    "prod_count": 244
   },
   {
     "id": "73",
@@ -557,7 +557,7 @@
     "name": "Mobile Accessories",
     "slug": "mobile-accessories",
     "parent_id": "",
-    "prod_count": 281
+    "prod_count": 282
   },
   {
     "id": "47",
@@ -585,7 +585,7 @@
     "name": "Mouse & Keyboard",
     "slug": "mouse",
     "parent_id": "20",
-    "prod_count": 223
+    "prod_count": 225
   },
   {
     "id": "4036",
@@ -648,14 +648,14 @@
     "name": "Others ",
     "slug": "mobile-accessories-others",
     "parent_id": "197",
-    "prod_count": 229
+    "prod_count": 230
   },
   {
     "id": "1983",
     "name": "Others Accessories",
     "slug": "others-accessories",
     "parent_id": "20",
-    "prod_count": 66
+    "prod_count": 67
   },
   {
     "id": "68",
@@ -865,7 +865,7 @@
     "name": "Smart Watch",
     "slug": "smart-watches",
     "parent_id": "197",
-    "prod_count": 457
+    "prod_count": 458
   },
   {
     "id": "1765",
@@ -879,7 +879,7 @@
     "name": "Smartphones ",
     "slug": "smartphone",
     "parent_id": "",
-    "prod_count": 108
+    "prod_count": 110
   },
   {
     "id": "3475",
@@ -963,7 +963,7 @@
     "name": "Tools & Hardware",
     "slug": "tools-hardware",
     "parent_id": "7",
-    "prod_count": 255
+    "prod_count": 256
   },
   {
     "id": "3476",
@@ -977,7 +977,7 @@
     "name": "True Wireless Earbuds",
     "slug": "true-wireless-earbud",
     "parent_id": "197",
-    "prod_count": 549
+    "prod_count": 550
   },
   {
     "id": "460",
