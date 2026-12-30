@@ -432,7 +432,7 @@ p{text-wrap:pretty}
 }
 </style>
 <link data-skin rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap">
-<link data-skin rel="stylesheet" href="skin.css?v=202612280857">
+<link data-skin rel="stylesheet" href="skin.css?v=202612280902">
 </head>
 <body>
 
@@ -698,6 +698,7 @@ function renderPager(){
 }
 
 async function openModal(p){
+  if(window.GodKit) return GodKit.open(p.id, viewIds);
   const overlay=document.getElementById('overlay');
   document.getElementById('mThumb').src=p.product_img||'';
   document.getElementById('mTitle').textContent=p.name;
@@ -853,6 +854,7 @@ async function api(url){
   return {};
 }
 
+let viewIds=[];
 function filterStaticProducts(urlStr){
   const u = new URL(urlStr, 'http://localhost');
   const catId = u.searchParams.get('category_id') || '';
@@ -872,6 +874,7 @@ function filterStaticProducts(urlStr){
   if(atl){
     list = list.filter(p => p.is_atl === 1);
   }
+  if(window.GodKit) list = list.filter(p => !GodKit.hidden(p.product_img));
 
   if(sort === 'price_asc'){
     list.sort((a,b) => (a.special_price||a.price) - (b.special_price||b.price));
@@ -881,6 +884,7 @@ function filterStaticProducts(urlStr){
     list.sort((a,b) => (b.discount||0) - (a.discount||0));
   }
 
+  viewIds = list.map(p => p.id); // the arrows in the graph follow this order
   const total = list.length;
   const offset = (page - 1) * per;
   const paged = list.slice(offset, offset + per);
@@ -888,11 +892,12 @@ function filterStaticProducts(urlStr){
   return { products: paged, total, page };
 }
 
+document.addEventListener('godkit:pictures',()=>{ if(allProducts.length) loadProducts(1); });
 function debounce(){ clearTimeout(searchTimer); searchTimer=setTimeout(()=>loadProducts(1),400); }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 
 init();
 </script>
-<script src="god-kit.js?v=202612251958" data-store="pickaboo" defer></script>
+<script src="god-kit.js?v=202612301351" data-store="pickaboo" defer></script>
 </body>
 </html>
