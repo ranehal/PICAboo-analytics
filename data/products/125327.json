@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125327",
+    "sku": "E1HK008GSC",
+    "name": "Sanaky 75 GPD RO Alkaline Water Purifier (SNK-E1HK008-H1)",
+    "slug": "sanaky-75-gpd-ro-alkaline-water-purifier-snk-e1hk008-h1",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/n/snk-e1hk008-h1-29-dec-2026-1.jpg",
+    "unit": "g",
+    "unit_value": 75.0,
+    "price": 37100.0,
+    "special_price": 28560.0,
+    "discount": 23.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 28560.0,
+    "max_price": 28560.0,
+    "avg_price": 28560.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 37100.0,
+      "special_price": 28560.0,
+      "discount": 23.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:57"
+    }
+  ]
+}

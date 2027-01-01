@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "71827",
+    "sku": "H200GSC",
+    "name": "Heron GRO-200 GPD RO Purifier",
+    "slug": "heron-gro-200-gpd-ro-purifier",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/e/heron-gro-200-29-12-26.jpg",
+    "unit": "g",
+    "unit_value": 200.0,
+    "price": 37600.0,
+    "special_price": 29120.0,
+    "discount": 23.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 29120.0,
+    "max_price": 29120.0,
+    "avg_price": 29120.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 37600.0,
+      "special_price": 29120.0,
+      "discount": 23.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:49"
+    }
+  ]
+}

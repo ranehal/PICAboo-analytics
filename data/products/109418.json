@@ -9,18 +9,18 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/a/p/ap1300-outdoor-14-may-2026.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 11500.0,
-    "special_price": 11000.0,
-    "discount": 4.0,
+    "price": 18200.0,
+    "special_price": 16000.0,
+    "discount": 12.0,
     "stock_available": 1,
-    "hist_days": 115,
+    "hist_days": 116,
     "min_price": 11000.0,
-    "max_price": 11000.0,
-    "avg_price": 11000.0,
-    "prev_price": null,
-    "changed_at": "2026-08-06",
+    "max_price": 16000.0,
+    "avg_price": 11033.56,
+    "prev_price": 11000.0,
+    "changed_at": "2027-01-01",
     "first_seen": "2026-08-06",
-    "last_seen": "2026-12-29",
+    "last_seen": "2027-01-01",
     "is_atl": 0
   },
   "history": [
@@ -828,6 +828,13 @@
       "discount": 4.0,
       "stock_available": 1,
       "scraped_at": "2026-12-29 00:44:51"
+    },
+    {
+      "price": 18200.0,
+      "special_price": 16000.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:38:32"
     }
   ]
 }

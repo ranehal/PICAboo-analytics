@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125374",
+    "sku": "MHD2226FNI",
+    "name": "Miyako 1600W Hair Dryer (MHD-2226)",
+    "slug": "miyako-1600w-hair-dryer-mhd-2226",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/h/mhd-2226-31-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 2600.0,
+    "special_price": 1190.0,
+    "discount": 54.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 1190.0,
+    "max_price": 1190.0,
+    "avg_price": 1190.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 2600.0,
+      "special_price": 1190.0,
+      "discount": 54.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:38:46"
+    }
+  ]
+}

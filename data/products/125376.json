@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125376",
+    "sku": "3MRTWPGSC",
+    "name": "3.2G MS Reserve Tank for RO Water Purifier",
+    "slug": "3-2g-ms-reserve-tank-for-ro-water-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/3/-/3-2g-ms-31-dec-2026.jpg",
+    "unit": "g",
+    "unit_value": 3.2,
+    "price": 4000.0,
+    "special_price": 3248.0,
+    "discount": 19.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 3248.0,
+    "max_price": 3248.0,
+    "avg_price": 3248.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 4000.0,
+      "special_price": 3248.0,
+      "discount": 19.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:55"
+    }
+  ]
+}

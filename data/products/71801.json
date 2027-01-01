@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "71801",
+    "sku": "L171GSC",
+    "name": "Lan Shan LSRO-171 Digital Hot Cold Warm RO Purifier",
+    "slug": "lan-shan-lsro-171-digital-hot-cold-warm-ro-purifier",
+    "category_id": "7",
+    "category_name": "Electronics & Appliances",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/l/s/lsro-171-29-12-26.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 127200.0,
+    "special_price": 112000.0,
+    "discount": 12.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 112000.0,
+    "max_price": 112000.0,
+    "avg_price": 112000.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 127200.0,
+      "special_price": 112000.0,
+      "discount": 12.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:49"
+    }
+  ]
+}

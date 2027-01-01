@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125372",
+    "sku": "MHD7885FNI",
+    "name": "Miyako 1200W Hair Dryer (MHD-7885)",
+    "slug": "miyako-1200w-hair-dryer-mhd-7885",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/m/hmd-7885-31-12-26-2.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1700.0,
+    "special_price": 999.0,
+    "discount": 41.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "avg_price": 999.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 1700.0,
+      "special_price": 999.0,
+      "discount": 41.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:40:00"
+    }
+  ]
+}

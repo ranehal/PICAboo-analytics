@@ -9,10 +9,10 @@
     "product_img": "https://storage.googleapis.com/pickaboo-prod/media/catalog/product/cache/948612736c72ae3709677d5981c43a49/p/x/px135-9-2-26-1.jpg",
     "unit": null,
     "unit_value": null,
-    "price": 2299.0,
-    "special_price": 1899.0,
-    "discount": 17.0,
-    "stock_available": 1,
+    "price": 0.0,
+    "special_price": 0.0,
+    "discount": 0.0,
+    "stock_available": 0,
     "hist_days": 116,
     "min_price": 1674.0,
     "max_price": 1899.0,
@@ -835,6 +835,13 @@
       "discount": 17.0,
       "stock_available": 1,
       "scraped_at": "2026-12-29 00:43:24"
+    },
+    {
+      "price": 0.0,
+      "special_price": 0.0,
+      "discount": 0.0,
+      "stock_available": 0,
+      "scraped_at": "2027-01-01 12:37:01"
     }
   ]
 }

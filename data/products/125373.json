@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125373",
+    "sku": "MHD7892TNI",
+    "name": "Miyako 1300W Hair Dryer (MHD-7892)",
+    "slug": "miyako-1300w-hair-dryer-mhd-7892",
+    "category_id": "1837",
+    "category_name": "Lifestyle",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/h/mhd-7892-31-12-26-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 1700.0,
+    "special_price": 1060.0,
+    "discount": 38.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 1060.0,
+    "max_price": 1060.0,
+    "avg_price": 1060.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 1700.0,
+      "special_price": 1060.0,
+      "discount": 38.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:40:00"
+    }
+  ]
+}

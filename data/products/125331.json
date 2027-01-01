@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125331",
+    "sku": "L6WULWGSC",
+    "name": "6W UV Light for RO Water Purifier",
+    "slug": "6w-uv-light-for-ro-water-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/6/-/6-watt-uv-light-30-12-26.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 700.0,
+    "special_price": 560.0,
+    "discount": 20.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 560.0,
+    "max_price": 560.0,
+    "avg_price": 560.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 700.0,
+      "special_price": 560.0,
+      "discount": 20.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:57"
+    }
+  ]
+}

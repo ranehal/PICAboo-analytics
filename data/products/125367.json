@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125367",
+    "sku": "H75GPMGSC",
+    "name": "Hi-Pure 75 GPD Premium RO Membrane Filter for Water Purifier",
+    "slug": "hi-pure-75-gpd-premium-ro-membrane-filter-for-water-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/h/i/hi-pure-75-gpd-1-31-12-26-1.jpg",
+    "unit": "g",
+    "unit_value": 75.0,
+    "price": 2100.0,
+    "special_price": 1120.0,
+    "discount": 47.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 1120.0,
+    "max_price": 1120.0,
+    "avg_price": 1120.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 2100.0,
+      "special_price": 1120.0,
+      "discount": 47.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:55"
+    }
+  ]
+}

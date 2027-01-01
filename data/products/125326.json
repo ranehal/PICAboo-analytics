@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125326",
+    "sku": "S2HK002GSC",
+    "name": "Sanaky 10 Stage Hot-RO-Alkaline Water Purifier (SNK-S2HK002-H3)",
+    "slug": "sanaky-10-stage-hot-ro-alkaline-water-purifier-snk-s2hk002-h3",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/n/snk-s2hk002-h3-29-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 47700.0,
+    "special_price": 36960.0,
+    "discount": 23.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 36960.0,
+    "max_price": 36960.0,
+    "avg_price": 36960.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 47700.0,
+      "special_price": 36960.0,
+      "discount": 23.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:57"
+    }
+  ]
+}

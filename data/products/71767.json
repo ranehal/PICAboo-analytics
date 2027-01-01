@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "71767",
+    "sku": "L101RGSC",
+    "name": "Lan Shan LSRO-101-BW 5 Stages RO Purifier",
+    "slug": "lan-shan-lsro-101-bw-5-stages-ro-purifier",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/1/0/10_3_6.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 26000.0,
+    "special_price": 20160.0,
+    "discount": 22.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 20160.0,
+    "max_price": 20160.0,
+    "avg_price": 20160.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 26000.0,
+      "special_price": 20160.0,
+      "discount": 22.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:34:09"
+    }
+  ]
+}

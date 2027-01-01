@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125319",
+    "sku": "CM6500BE2PGLO",
+    "name": "Cudy M6500 Dual Band BE6500 2.5G Mesh Wi-Fi 7 System Router (2-Pack)",
+    "slug": "cudy-m6500-dual-band-be6500-2-5g-mesh-wi-fi-7-system-router-2-pack",
+    "category_id": "20",
+    "category_name": "Computer Accessories",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/m/6/m6500-29-12-26-1.jpg",
+    "unit": "g",
+    "unit_value": 2.5,
+    "price": 43700.0,
+    "special_price": 39300.0,
+    "discount": 10.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 39300.0,
+    "max_price": 39300.0,
+    "avg_price": 39300.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 43700.0,
+      "special_price": 39300.0,
+      "discount": 10.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:37:43"
+    }
+  ]
+}

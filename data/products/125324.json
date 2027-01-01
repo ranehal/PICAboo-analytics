@@ -1,0 +1,35 @@
+{
+  "product": {
+    "id": "125324",
+    "sku": "S3HK001GSC",
+    "name": "Sanaky Hot-Cold-Normal-RO-Alkaline Water Purifier (SNK-S3HK001-H4)",
+    "slug": "sanaky-hot-cold-normal-ro-alkaline-water-purifier-snk-s3hk001-h4",
+    "category_id": "78",
+    "category_name": "Water Purifiers & Filters",
+    "product_img": "https://cdn.pickaboo.com/media/catalog/product/s/n/snk-s3hk001-h4-29-dec-2026-1.jpg",
+    "unit": null,
+    "unit_value": null,
+    "price": 51900.0,
+    "special_price": 41440.0,
+    "discount": 20.0,
+    "stock_available": 1,
+    "hist_days": 1,
+    "min_price": 41440.0,
+    "max_price": 41440.0,
+    "avg_price": 41440.0,
+    "prev_price": null,
+    "changed_at": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "is_atl": 0
+  },
+  "history": [
+    {
+      "price": 51900.0,
+      "special_price": 41440.0,
+      "discount": 20.0,
+      "stock_available": 1,
+      "scraped_at": "2027-01-01 12:33:57"
+    }
+  ]
+}

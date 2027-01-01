@@ -88,7 +88,7 @@
     "name": "Computer Accessories",
     "slug": "computer-accessories",
     "parent_id": "",
-    "prod_count": 416
+    "prod_count": 417
   },
   {
     "id": "167",
@@ -200,7 +200,7 @@
     "name": "Electronics & Appliances",
     "slug": "electronics-appliances",
     "parent_id": "",
-    "prod_count": 1034
+    "prod_count": 1041
   },
   {
     "id": "4312",
@@ -228,7 +228,7 @@
     "name": "Fan",
     "slug": "fan",
     "parent_id": "7",
-    "prod_count": 244
+    "prod_count": 252
   },
   {
     "id": "73",
@@ -249,7 +249,7 @@
     "name": "Gas Burner",
     "slug": "gas-stove",
     "parent_id": "7",
-    "prod_count": 87
+    "prod_count": 88
   },
   {
     "id": "3482",
@@ -494,7 +494,7 @@
     "name": "Lifestyle",
     "slug": "lifestyle",
     "parent_id": "",
-    "prod_count": 655
+    "prod_count": 659
   },
   {
     "id": "3915",
@@ -725,7 +725,7 @@
     "name": "Refrigerator & Freezer",
     "slug": "refrigerator",
     "parent_id": "7",
-    "prod_count": 256
+    "prod_count": 258
   },
   {
     "id": "77",
@@ -1047,7 +1047,7 @@
     "name": "Water Purifiers & Filters",
     "slug": "water-filter",
     "parent_id": "7",
-    "prod_count": 135
+    "prod_count": 173
   },
   {
     "id": "57",
